@@ -50,7 +50,9 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 1. Thursday, August 25 Command Line I (Online Only. Consider attending PRC). 
 Topics:
 
-* Slides: Intro, Slack, Linux (Meg) 
+* Slides: 
+  * [Syllabus, Slack](https://utk.instructuremedia.com/embed/091554ff-4fec-42ae-b3f8-7024fed1c98f) 
+  * [History of Bioinformatics, Linux](https://utk.instructuremedia.com/embed/734f8a1a-b6be-441a-baf0-39630c0aecf1)
 * Lab: Get on Sphinx
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson)
