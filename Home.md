@@ -39,7 +39,115 @@ Tuesday | November 29 |   | No class. Work on Test 4.
 Thursday | December 1 |   | No class. Work on Test 4.
 
 
-
 ## Course Materials
 
-### Thursday, August 25 - Day 1
+
+### Class 1. Thursday, August 25 Command Line I (Online Only. Consider attending PRC). 
+Topics:
+
+* Slides: Intro, Slack, Linux (Meg) 
+* Lab: Get on Centaur
+* [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson)
+* [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson)
+
+### Class 2. Tuesday, August 30, Command Line II (In person.) 
+* Slides: Computers and HPCs (Meg) 
+* [SWC 3](https://swcarpentry.github.io/shell-novice/03-create/index.html) - Working With Files and Directories (Ryan)
+
+### Class 3. Thursday, September 1, Command Line III (Online Only. Football parking mess.)
+* Slides: Managing Data/Reproducibility (Meg)
+* [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html) - Pipes and Filters (Allyson)
+
+### Class 4. Tuesday, September 6, Command Line IV (In person.)
+* Slides: Sequence Alignment (Meg)
+* Lab: BLAST and Diamond
+
+### Class 5. Thursday, September 8, Command Line V (In person.) 
+* Slides: ABD1: Biological Data Repositories (Meg) 
+* [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop/index.html) - Loops
+
+### Class 6. Tuesday, September 13 (No class.)
+Work on Test 1. 
+
+
+### Class 7. Thursday, September 15, Short Read Variation I (In person.) 
+* Slides: Short reads. Illumina, QC (Meg)
+* Slides: Trimming. (Ryan)
+* Slides: Ant data (Allyson)
+* Lab: DNA I  - Read QC and trimming
+
+### Class 8. Tuesday, September 20, Short Read Variation II (In person.) 
+* Slides: Read Mapping (Meg)
+* Lab: DNA II - Read mapping and loops
+
+### Class 9. Thursday, September 22, Short Read Variation III (In person.) 
+* Slides: Variant Calling  (Meg)
+* Lab: DNA III - SNP Calling and shell scripts
+
+### Class 10. Tuesday, September 27, Short Read Variation IV (In person.) 
+* ABD2: FAIR and databases (Meg or recording)
+* Lab: DNA IV - IGV, SNPEff
+
+### Class 11. Thursday, September 29 (No class. Work on Test 2. Consider attending PRC.) 
+* ASSIGNMENT 2 
+
+### Class 12. Tuesday, October 4 (No class. Work on Test 2.)
+
+### Thursday, October 6 (No class. UTK Holiday.)
+
+### Class 13. Tuesday, October 11, Long Reads I (In person.)
+* Slides: Long Reads 
+* Lab: Long Reads I - QC and Assembly
+
+### Class 14. Thursday, October 13, Long Reads II (In person.)
+* Slides: Genomes (Meg)
+* Lab: Long Reads II - BUSCO, Dot Plots, SyRI
+
+### Class 15. Tuesday, October 18, Long Reads III (In person.)
+* Slides: Pangenomes (Meg)
+* Lab: Long Reads III - Mapping, Structural Variants
+
+### Class 16. Thursday, October 20, Long Reads IV (In person.) 
+* Slides: Comparative Genomics (Meg)
+* Lab: Long Reads IV - Orthofinder, McScanX
+
+### Class 17. Tuesday, October 25, ISAAC (In person.)
+* Slides: ISAAC (Meg)
+* Lab: ISAAC
+
+### Class 18. Thursday, October 27, (No class. Work on Test 3. Consider attending PRC.) 
+* ASSIGNMENT 3
+
+### Class 19. Tuesday, November 1 (No class. Work on Test 3.)
+
+### Class 20. Thursday, November 3, RNA I (In person.)
+* Slides: RNASeq 
+* Lab: RNASeq I - QC, Mapping w/ STAR
+
+### Class 21. Tuesday, November 8, RNA II (In person.)
+* Slides: Project Design, GFF (Meg)
+* Lab: RNASeq II - Salmon, tximport
+
+### Class 22. Thursday, November 10, RNA III (In person.) 
+* Slides: Normalization, Data Exploration (Meg) 
+* Lab: RNASeq III - DESeq2, EdgeR
+
+### Class 23. Tuesday, November 15, RNA IV (In person.)
+* Slides: ABD3: Biological databases and types of data (Beant)
+* Lab:  RNASeq IV - Functional enrichment
+
+### Class 24. Thursday, November 17, FAIR I (Online Only. Consider attending PRC.)
+* Slides: ABD4: Finding and obtaining data (Meg or recording)
+* Lab: FAIR I
+
+### Class 25. Tuesday, November 22, FAIR II (In person.) 
+* Slides: ABD5: Submitting data, DMPs (Meg or recording) 
+* Lab: FAIR II
+
+### Thursday, November 24, No class. UTK Holiday. 
+
+### Class 26. Tuesday, November 29, (No class. Work on Test 4.)
+ASSIGNMENT 4
+
+### Class 27. Thursday, December 1 (No class. Work on Test 4.)
+
