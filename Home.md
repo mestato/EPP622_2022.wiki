@@ -5,6 +5,11 @@ The purpose of this site is to provide a resource for students and instructors p
 
 [Syllabus Version 1](https://docs.google.com/document/d/112MHRfJkrDq7rMdel3uHD2ycjcwPnCu5/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
 
+## Quick Log In
+```
+ssh username@sphinx.ag.utk.edu
+```
+
 ## Quick Schedule
 Day | Date | Topic | Format
 -- | -- | -- | --
@@ -46,7 +51,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 Topics:
 
 * Slides: Intro, Slack, Linux (Meg) 
-* Lab: Get on Centaur
+* Lab: Get on Sphinx
 * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson)
 * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson)
 
