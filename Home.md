@@ -53,9 +53,10 @@ Topics:
 * Slides: 
   * Syllabus, Slack - [Video](https://utk.instructuremedia.com/embed/091554ff-4fec-42ae-b3f8-7024fed1c98f) 
   * History of Bioinformatics, Linux - [Video](https://utk.instructuremedia.com/embed/734f8a1a-b6be-441a-baf0-39630c0aecf1), [Slides](https://docs.google.com/presentation/d/1sgBG19exSznuIj0HNufhdBB-A_SvysKIlbnXWsknYcg/edit?usp=sharing)
-* Lab: Get on Sphinx
-* [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson)
-* [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson)
+* Lab: 
+  * [[Get on Sphinx]]
+  * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson)
+  * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson)
 * Reading: 
   * [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445) Gauthier et al 2019
   * [How Margaret Dayhoff Brought Modern Computing to Biology](https://www.smithsonianmag.com/science-nature/how-margaret-dayhoff-helped-bring-computing-scientific-research-180971904/) - McNeill, Smithsonian 2019
