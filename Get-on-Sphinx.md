@@ -1,4 +1,4 @@
-In this section, we will go over how to log into Sphinx, one of two computational servers here at UTK. 
+In this section, we will go over how to log into Sphinx, one of two UTIA computational servers . 
 
 
 # Server Access
