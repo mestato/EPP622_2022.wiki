@@ -56,7 +56,7 @@ Topics:
 * Lab: 
   * [[Get on Sphinx]]
   * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson) - [Video](https://utk.instructuremedia.com/embed/669daa28-3dae-41e3-8c41-b18789e8ce38), [Slides](https://drive.google.com/file/d/1pDfChAkAnuB_9sHRkEIrxgDWMjQrcvOy/view?usp=sharing)
-  * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson) - [[Video]]
+  * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson) - [Video](https://utk.instructuremedia.com/embed/50aa5c5e-a022-435c-aa69-2c1c624f712c)
 * Reading: 
   * [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445) Gauthier et al 2019
   * [How Margaret Dayhoff Brought Modern Computing to Biology](https://www.smithsonianmag.com/science-nature/how-margaret-dayhoff-helped-bring-computing-scientific-research-180971904/) - McNeill, Smithsonian 2019
