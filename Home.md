@@ -55,7 +55,7 @@ Topics:
   * History of Bioinformatics, Linux - [Video](https://utk.instructuremedia.com/embed/734f8a1a-b6be-441a-baf0-39630c0aecf1), [Slides](https://docs.google.com/presentation/d/1sgBG19exSznuIj0HNufhdBB-A_SvysKIlbnXWsknYcg/edit?usp=sharing)
 * Lab: 
   * [[Get on Sphinx]]
-  * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson) - [Video](https://utk.instructuremedia.com/embed/669daa28-3dae-41e3-8c41-b18789e8ce38), [Slides](https://docs.google.com/presentation/d/177cA8n0np2jihAzze6xzNKJB-Yr4f-qXTenfbvF6SF8/edit?usp=sharing)
+  * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson) - [Video](https://utk.instructuremedia.com/embed/669daa28-3dae-41e3-8c41-b18789e8ce38), [Slides](https://drive.google.com/file/d/1pDfChAkAnuB_9sHRkEIrxgDWMjQrcvOy/view?usp=sharing)
   * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson) - [[Video]]
 * Reading: 
   * [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445) Gauthier et al 2019
