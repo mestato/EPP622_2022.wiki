@@ -57,7 +57,7 @@ Topics:
   * [[Get on Sphinx]]
   * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson) - [Video](https://utk.instructuremedia.com/embed/669daa28-3dae-41e3-8c41-b18789e8ce38), [Slides](https://drive.google.com/file/d/1pDfChAkAnuB_9sHRkEIrxgDWMjQrcvOy/view?usp=sharing)
   * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson) - [Video](https://utk.instructuremedia.com/embed/50aa5c5e-a022-435c-aa69-2c1c624f712c)
-    * Command to download data for command line lessons (make sure you're in your home directory (``/home/your_utk_username``): ``wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip``
+    * Command to download data for command line lessons (make sure you're in your home directory (``/home/your_utk_username``)): ``wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip``
 
 * Reading: 
   * [A brief history of bioinformatics](https://academic.oup.com/bib/article/20/6/1981/5066445) Gauthier et al 2019
