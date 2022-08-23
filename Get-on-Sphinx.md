@@ -36,7 +36,7 @@ ssh your_utk_username@sphinx.ag.utk.edu
 ```
 **ssh** stands for secure shell, which allows you to securely login to a remote server.
 
-The password for login will be the same as your UTK passcode. Please note that nothing appears as you type your password, therefore making it look like you haven't type anything. This provides a user additional security. Press ``enter/return`` after typing. 
+The password for login will be the same as your UTK passcode. Please note that nothing appears as you type your password; this is expected, as it provides a user additional security. Press ``enter/return`` after typing. 
 
 If you are a first-time user, you will receive the following message:
 ```
