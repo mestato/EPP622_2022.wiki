@@ -55,6 +55,7 @@ Topics:
   * History of Bioinformatics, Linux - [Video](https://utk.instructuremedia.com/embed/734f8a1a-b6be-441a-baf0-39630c0aecf1), [Slides](https://docs.google.com/presentation/d/1sgBG19exSznuIj0HNufhdBB-A_SvysKIlbnXWsknYcg/edit?usp=sharing)
 * Lab: 
   * [[Get on Sphinx]]
+  * [[Getting started with PowerShell (Windows users)]]
   * [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro/index.html) - Introducing the Shell (Allyson) - [Video](https://utk.instructuremedia.com/embed/669daa28-3dae-41e3-8c41-b18789e8ce38), [Slides](https://drive.google.com/file/d/1pDfChAkAnuB_9sHRkEIrxgDWMjQrcvOy/view?usp=sharing)
   * [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir/index.html) - Navigating Files and Directories (Allyson) - [Video](https://utk.instructuremedia.com/embed/50aa5c5e-a022-435c-aa69-2c1c624f712c)
     * Command to download data for command line lessons (make sure you're in your home directory (``/home/your_utk_username``)): ``wget https://swcarpentry.github.io/shell-novice/data/shell-lesson-data.zip``
