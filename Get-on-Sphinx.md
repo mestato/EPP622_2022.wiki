@@ -7,7 +7,7 @@ In this section, we will go over how to log into Sphinx, one of two UTIA computa
 
 2. Now you must set posixAccount attribute and associated metadata on your LDAP entry - this can be done by visiting [https://setuplinux.utk.edu/](https://setuplinux.utk.edu/). Make sure you click "Create Account" so you can access the server.
 
-3. Once you're able to log in, update your ``~/.bash_profile`` with your favorite text editor (i.e. ``nano`` or ``vim``) to include the following:
+3. Once you're able to log in (see below log-in instructions prior to this step), update your ``~/.bash_profile`` with your favorite text editor (i.e. ``nano`` or ``vim``) to include the following:
 ```
 # .bash_profile
 
