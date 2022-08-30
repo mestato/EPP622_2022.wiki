@@ -68,9 +68,8 @@ Topics:
 ### Class 2. Tuesday, August 30, Command Line II (In person.) 
 * Lab:
   * [Slides: Computers and HPCs](https://docs.google.com/presentation/d/1wo8OOqeOwEouIJNXpWHPEqkHpKTVYn58eYxT9pS7xxI/edit?usp=sharing)
-  * Recording 
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create/index.html) - Working With Files and Directories (Ryan)
-  * Recording
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/315d0907-a970-4281-a7a3-5548ad7ce1b0)
 * Reading
   * [Why do Bioinformaticians Avoid Using Windows?](https://towardsdatascience.com/why-do-bioinformaticians-avoid-using-windows-c5acb034f63c)
 
