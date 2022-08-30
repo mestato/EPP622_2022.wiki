@@ -66,8 +66,13 @@ Topics:
 * Book Recommendation: [Bioinformatics Data Skills: Reproducible and Robust Research with Open Source Tools](https://www.amazon.com/Bioinformatics-Data-Skills-Reproducible-Research/dp/1449367372/ref=asc_df_1449367372/?tag=hyprod-20&linkCode=df0&hvadid=312130957577&hvpos=&hvnetw=g&hvrand=2428639128252987670&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9013452&hvtargid=pla-458238281452&psc=1) Buffalo 2019
 
 ### Class 2. Tuesday, August 30, Command Line II (In person.) 
-* Slides: Computers and HPCs (Meg) 
+* Lab:
+  * [Slides: Computers and HPCs](https://docs.google.com/presentation/d/1wo8OOqeOwEouIJNXpWHPEqkHpKTVYn58eYxT9pS7xxI/edit?usp=sharing]
+  * Recording 
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create/index.html) - Working With Files and Directories (Ryan)
+  * Recording
+* Reading
+  * [Why do Bioinformaticians Avoid Using Windows?](https://towardsdatascience.com/why-do-bioinformaticians-avoid-using-windows-c5acb034f63c)
 
 ### Class 3. Thursday, September 1, Command Line III (Online Only. Football parking mess.)
 * Slides: Managing Data/Reproducibility (Meg)
