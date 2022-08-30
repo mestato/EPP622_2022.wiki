@@ -67,7 +67,7 @@ Topics:
 
 ### Class 2. Tuesday, August 30, Command Line II (In person.) 
 * Lab:
-  * [Slides: Computers and HPCs](https://docs.google.com/presentation/d/1wo8OOqeOwEouIJNXpWHPEqkHpKTVYn58eYxT9pS7xxI/edit?usp=sharing]
+  * [Slides: Computers and HPCs](https://docs.google.com/presentation/d/1wo8OOqeOwEouIJNXpWHPEqkHpKTVYn58eYxT9pS7xxI/edit?usp=sharing)
   * Recording 
 * [SWC 3](https://swcarpentry.github.io/shell-novice/03-create/index.html) - Working With Files and Directories (Ryan)
   * Recording
