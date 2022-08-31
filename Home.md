@@ -76,7 +76,8 @@ Topics:
 ### Class 3. Thursday, September 1, Command Line III (Online Only. Football parking mess.)
 * Slides: Managing Data/Reproducibility (Meg)
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html) - Pipes and Filters (Allyson)
-* [The 40 Most-Used Linux Commands You Should Know](https://kinsta.com/blog/linux-commands/)
+* Reading
+  * [The 40 Most-Used Linux Commands You Should Know](https://kinsta.com/blog/linux-commands/)
 
 ### Class 4. Tuesday, September 6, Command Line IV (In person.)
 * Slides: Sequence Alignment (Meg)
