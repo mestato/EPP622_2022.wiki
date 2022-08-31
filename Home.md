@@ -75,17 +75,17 @@ Topics:
 
 ### Class 3. Thursday, September 1, Command Line III (Online Only. Football parking mess.)
 * Slides: Managing Data/Reproducibility (Meg)
-* [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html) - Pipes and Filters (Allyson)
+* [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html) - Pipes and Filters (Allyson) [Video](https://utk.instructuremedia.com/embed/47389782-8161-4316-addd-d5b48dc01eaf)
 * Reading
   * [The 40 Most-Used Linux Commands You Should Know](https://kinsta.com/blog/linux-commands/)
 
 ### Class 4. Tuesday, September 6, Command Line IV (In person.)
 * Slides: Sequence Alignment (Meg)
-* Lab: BLAST and Diamond
+* Lab: BLAST and Diamond (Ryan)
 
 ### Class 5. Thursday, September 8, Command Line V (In person.) 
 * Slides: ABD1: Biological Data Repositories (Meg) 
-* [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop/index.html) - Loops
+* [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop/index.html) - Loops (Allyson)
 
 ### Class 6. Tuesday, September 13 (No class.)
 Work on Test 1. 
