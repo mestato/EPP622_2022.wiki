@@ -75,8 +75,8 @@ Topics:
 
 ### Class 3. Thursday, September 1, Command Line III (Online Only. Football parking mess.)
 * Lecture:
-  * AgBioData Intro [Slides](https://docs.google.com/presentation/d/1lpFfg62PfzenpyyKFFH7ZG4QGg9cDhjQiMv7nuAylv8/edit?usp=sharing) & [Video]
-  * AgBioData Lesson 1 - Intro to Biological Databases and Repositories [Slides](https://docs.google.com/presentation/d/1k1uPpOOsCBghNjKzCEr98NaMPrVciMJzbdXveoIjyqs/edit?usp=sharing) & [Video]
+  * AgBioData Intro [Slides](https://docs.google.com/presentation/d/1lpFfg62PfzenpyyKFFH7ZG4QGg9cDhjQiMv7nuAylv8/edit?usp=sharing) & [Video](https://utk.instructuremedia.com/embed/1e4ed884-f2d6-48d1-bd69-7e886fb104fa)
+  * AgBioData Lesson 1 - Intro to Biological Databases and Repositories [Slides](https://docs.google.com/presentation/d/1k1uPpOOsCBghNjKzCEr98NaMPrVciMJzbdXveoIjyqs/edit?usp=sharing) & [Video](https://utk.instructuremedia.com/embed/1de95600-4feb-4cc0-8462-30b6f7d8ed8c)
 * [SWC 4](https://swcarpentry.github.io/shell-novice/04-pipefilter/index.html) - Pipes and Filters (Allyson) [Video](https://utk.instructuremedia.com/embed/47389782-8161-4316-addd-d5b48dc01eaf)
 * Reading
   * [The 40 Most-Used Linux Commands You Should Know](https://kinsta.com/blog/linux-commands/)
