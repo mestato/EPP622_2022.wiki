@@ -82,7 +82,7 @@ Topics:
   * [The 40 Most-Used Linux Commands You Should Know](https://kinsta.com/blog/linux-commands/)
 
 ### Class 4. Tuesday, September 6, Command Line IV (In person.)
-* Sequence Alignment: [Slide](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit#slide=id.p) & Video
+* Sequence Alignment: [Slide](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit?usp=sharing) & Video
 * Lab: BLAST and Diamond (Ryan)
 
 ### Class 5. Thursday, September 8, Command Line V (In person.) 
