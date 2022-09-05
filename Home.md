@@ -82,11 +82,11 @@ Topics:
   * [The 40 Most-Used Linux Commands You Should Know](https://kinsta.com/blog/linux-commands/)
 
 ### Class 4. Tuesday, September 6, Command Line IV (In person.)
-* Slides: Sequence Alignment (Meg)
+* Sequence Alignment: [Slide](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit#slide=id.p) & Video
 * Lab: BLAST and Diamond (Ryan)
 
 ### Class 5. Thursday, September 8, Command Line V (In person.) 
-* Slides: ABD1: Biological Data Repositories (Meg) 
+* Slides: Data Management 
 * [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop/index.html) - Loops (Allyson)
 
 ### Class 6. Tuesday, September 13 (No class.)
