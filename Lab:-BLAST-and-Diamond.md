@@ -1,5 +1,3 @@
-# Lab: BLAST and Diamond
-
 ## Set Up
 
 If you haven't already, log into sphinx. Stay in your home directory.
