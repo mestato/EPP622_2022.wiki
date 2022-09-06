@@ -65,16 +65,18 @@ This works, so why didn't the first search for blast find anything? The 'spack l
 spack list | grep "blast"
 ```
 
-Finally, we can also see the installation information in spack using 'info'
-```
-spack info blast-plus
-```
-
 ---
 > Grep?
 > Grep is short hand for "globally search a regular expression and print". So what exactly is a regular expression? Well, it's a formal language to define search patterns. Regular expressions (also known as regex) are extremely powerful, and if you are going to be doing a lot of file manipulation and data science, worth learning more about!
 ---
 
+
+Further, we can also see the installation information in spack using 'info'
+```
+spack info blast-plus
+```
+
+Finally, we actually load the existing software package:
 ```
 spack load blast-plus
 ```
