@@ -83,7 +83,7 @@ Topics:
 
 ### Class 4. Tuesday, September 6, Command Line IV (In person.)
 * Sequence Alignment: [Slide](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit?usp=sharing) & Video
-* Lab: BLAST and Diamond (Ryan)
+* [[Lab: BLAST and Diamond]] (Ryan)
 
 ### Class 5. Thursday, September 8, Command Line V (In person.) 
 * Slides: Data Management 
