@@ -84,6 +84,7 @@ Topics:
 ### Class 4. Tuesday, September 6, Command Line IV (In person.)
 * Sequence Alignment: [Slide](https://docs.google.com/presentation/d/1NecHweqYZ9HMICOp_YQnfKBCq_wmDiScjMQbIF_uFxE/edit?usp=sharing) & Video
 * [[Lab: BLAST and Diamond]] (Ryan)
+* [Class and Lab Recording](https://utk.instructuremedia.com/embed/226e9cb7-d058-493a-b9ee-9d74f0606729)
 * Additional reading for learning more if you are interested:
   * Buchfink et al. 2001 [Sensitive protein alignments at tree-of-life scale using DIAMOND](https://www.nature.com/articles/s41592-021-01101-x)
   * Software Carpentry's [Regular Expressions for Biologists](https://carpentries-incubator.github.io/regex-novice-biology/index.html)
