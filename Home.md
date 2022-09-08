@@ -93,6 +93,7 @@ Topics:
 ### Class 5. Thursday, September 8, Command Line V (In person.) 
 * Slides: [Data Management](https://docs.google.com/presentation/d/1OqNMe2Pr_hDXOtaj1-0N3wKSEkjG0FQZQYe9Sdv9UQ0/edit?usp=sharing)
 * [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop/index.html) - Loops (Allyson)
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/b690e564-b2dd-4a26-95d0-d6a00c49b5a5)
 
 ### Class 6. Tuesday, September 13 (No class.)
 Work on Test 1. 
