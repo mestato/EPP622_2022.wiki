@@ -91,7 +91,7 @@ Topics:
   * [Diamond software & documentation](https://github.com/bbuchfink/diamond)
 
 ### Class 5. Thursday, September 8, Command Line V (In person.) 
-* Slides: Data Management 
+* Slides: [Data Management](https://docs.google.com/presentation/d/1OqNMe2Pr_hDXOtaj1-0N3wKSEkjG0FQZQYe9Sdv9UQ0/edit?usp=sharing)
 * [SWC 5](https://swcarpentry.github.io/shell-novice/05-loop/index.html) - Loops (Allyson)
 
 ### Class 6. Tuesday, September 13 (No class.)
