@@ -259,7 +259,12 @@ This is still very inefficient compared to what we can do. Lets imagine needing 
 
 An alternative basic alignment tool to BLAST is diamond. Currently, diamond only works for proteins and translated nucleic acid alignments. See the [diamond documentation](https://github.com/bbuchfink/diamond/wiki). Diamond runs *much* faster than BLAST, but hasn't been around as long.
 
-Similarly, diamond also creates a database:
+Load up diamond using spack:
+```
+spack load diamond
+```
+
+Similarly to BLAST, diamond also creates a database:
 ```
 diamond makedb --in human.1.protein.faa --db human_db
 ```
