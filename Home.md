@@ -103,7 +103,7 @@ Work on Test 1.
 * Slides: Short reads. Illumina, QC (Meg)
 * Slides: Trimming. (Ryan)
 * Slides: Ant data (Allyson)
-* [[Lab: DNA I  - Read QC and trimming]]
+* [[Lab: DNA I - Read QC and trimming]]
 
 ### Class 8. Tuesday, September 20, Short Read Variation II (In person.) 
 * Slides: Read Mapping (Meg)
