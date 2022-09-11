@@ -1,6 +1,6 @@
 ## Read Assignment
 
-The _S. invicta_ RAD data we are using for the labs comes from this [project](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA448217). We have already downloaded all the reads, which can be found here: ``` ```. Please view the below table, as every student has been assigned a read for the duration of the DNA I unit.
+The _S. invicta_ RAD data we are using for the labs comes from this [project](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA448217). We have already downloaded all the reads, which can be found here: ``` /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta```. Please view the below table, as every student has been assigned a read for the duration of the DNA I unit.
 
 |Student|Read Accession|Total # Reads|Location
 |-------|--------------|------------|----------|
