@@ -21,7 +21,7 @@ To the *bottom* of the .bash_profile file, add:
 ```
 export SPACK_ROOT=/pickett_shared/spack
 PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
-$SPACK_ROOT/share/spack/setup-env.sh
+. $SPACK_ROOT/share/spack/setup-env.sh
 ```
 See more detailed instructions on preparing the profile for spack [here](https://github.com/mestato/EPP622_2022/wiki/Get-on-Sphinx).
 
