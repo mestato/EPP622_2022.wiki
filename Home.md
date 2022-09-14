@@ -108,7 +108,7 @@ Work on Test 1.
     * [MGI CoolMPS](https://www.youtube.com/watch?v=0bqIBtMS3xw)
   * [A $100 genome? New DNA sequencers could be a ‘game changer’ for biology, medicine](https://www.science.org/content/article/100-genome-new-dna-sequencers-could-be-game-changer-biology-medicine) - Pennisi, News article, Science 6/15/22
 * Trimming. (Ryan)
-  * [Slides]
+  * [Slides](https://docs.google.com/presentation/d/1Co2M061yhi37T20DA2JAZLRRBWsCWl0rpBNs5CmZ21Q/edit?usp=sharing)
   * [An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis](https://journals.plos.org/plosone/article/authors?id=10.1371/journal.pone.0085024) - Del Fabbro et al 2013
   * [Trimming of sequence reads alters RNA-Seq gene expression estimates](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-0956-2) - Wiliams et al 2016
 * Slides: Ant data (Allyson)
