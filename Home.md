@@ -100,7 +100,13 @@ Work on Test 1.
 
 
 ### Class 7. Thursday, September 15, Short Read Variation I (In person.) 
-* Slides: Short reads. Illumina, QC (Meg)
+* Lecture: NGS Intro
+  * [Slides](https://docs.google.com/presentation/d/1bsWqlUG8I8OXatGz49d3zsKJJzSJ47YbFsC0ahNPzEs/edit?usp=sharing)
+  * Short YouTube Videos
+    * [Illumina Sequencing By Synthesis](https://youtu.be/fCd6B5HRaZ8)
+    * [MGI DNA Nanoball Sequencing](https://www.youtube.com/watch?v=xUVdJN0m38c)
+    * [MGI CoolMPS](https://www.youtube.com/watch?v=0bqIBtMS3xw)
+  * [A $100 genome? New DNA sequencers could be a ‘game changer’ for biology, medicine](https://www.science.org/content/article/100-genome-new-dna-sequencers-could-be-game-changer-biology-medicine) - Pennisi, News article, Science 6/15/22
 * Slides: Trimming. (Ryan)
 * Slides: Ant data (Allyson)
 * [[Lab: DNA I - Read QC and trimming]]
