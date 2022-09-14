@@ -1,4 +1,4 @@
-## Read Assignment
+## 1. Finding and assigning fastq data files
 
 The _S. invicta_ RAD data we are using for the labs comes from this [project](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA448217). We have already downloaded all the reads, which can be found here: ``` /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta```. Please view the below table, as every student has been assigned a read for the duration of the DNA I unit.
 
@@ -31,3 +31,73 @@ The _S. invicta_ RAD data we are using for the labs comes from this [project](ht
 |Bryce Trull|SRR6922291|1154914|El Recreo, Argentina
 |Jackson Turner|SRR6922309|1771519|El Recreo, Argentina
 |Instructor|SRR6922470|1548618|El Recreo, Argentina
+
+## 2. Setting up a personal directory
+Go to the analysis directory within the EPP 622 course directory:
+```
+/pickett_shared/teaching/EPP622_Fall2022/analysis
+```
+...and make a personal analysis folder. For example:
+
+```
+mkdir <your user id goes here>
+cd <your user id goes here>
+```
+
+## 3. Running fastqc
+Now, let's make a directory where we will run`fastqc:
+```
+mkdir 1_fastqc
+cd 1_fastqc
+```
+
+We can create a soft link (symbolic link) to the raw data
+```
+ln -s ../../../raw_data/solenopsis_invicta/<your subset>.fastq .
+```
+
+Let's load fastqc:
+```
+spack load fastqc
+```
+
+Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one forward read fastq file -
+```
+fastqc <your subset>
+```
+
+This program outputs results in`.zip and .html formats. We can't inspect them on sphinx, so we'll need to copy them to our own devices.
+```
+scp '<your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis/<your_username>/1_fastqc/*html' ./
+```
+
+## 4. Running Skewer
+[skewer github](https://github.com/relipmoc/skewer)
+
+Skewer is a fast and accurate adapter trimmer for next-generation sequencing paired-end reads. It has several features such as detecting and removing adapter sequences, trimming sequences based on phred quality scores etc. Now, go to your personal analyses directory and make a new directory -
+```
+cd /pickett_shared/teaching/EPP622_Fall2022/analysis/<your name>
+mkdir 2_skewer
+cd 2_skewer
+```
+
+Soft link the raw data files here, too (the space is free!) 
+```
+ln -s ../../../raw_data/solenopsis_invicta/<your subset>.fastq .
+```
+
+Skewer is installed locally on sphinx therefore, we won't have to use Spack to load it this time.
+```
+/sphinx_local/software/skewer/skewer -t 2 -l 95 -x AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG -Q 30 <your subset> -o <outfile name>
+```
+
+`-t` stands for number of threads used by this command  
+`-l` stands for minimum length of sequence we want to keep in our analyses    
+`-Q` is the minimum mean quality score (Phred score) of the sequence (across the entire read length)
+
+## 5. Run fastqc on trimmed files
+
+Now that we have trimmed our sequence file, let's check it's quality using fastqc. So, go back to your personal directory and make a new directory -
+```
+fastqc <your subset>-trimmed.fastq
+```
