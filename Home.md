@@ -113,6 +113,7 @@ Work on Test 1.
   * [Trimming of sequence reads alters RNA-Seq gene expression estimates](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-0956-2) - Wiliams et al 2016
 * [Slides: Ant data (Allyson)](https://drive.google.com/file/d/1hefCypJnRuTUE8Vob9ghvRnz4cODJX74/view?usp=sharing)
 * [[Lab: DNA I - Read QC and trimming]]
+* [Class and Lab Recording](https://utk.instructuremedia.com/embed/bd9efd86-512a-4df8-a4fe-b4970f86ffa1)
 
 ### Class 8. Tuesday, September 20, Short Read Variation II (In person.) 
 * Slides: Read Mapping and GBS (Meg)
