@@ -111,7 +111,7 @@ Work on Test 1.
   * [Slides](https://docs.google.com/presentation/d/1Co2M061yhi37T20DA2JAZLRRBWsCWl0rpBNs5CmZ21Q/edit?usp=sharing)
   * [An Extensive Evaluation of Read Trimming Effects on Illumina NGS Data Analysis](https://journals.plos.org/plosone/article/authors?id=10.1371/journal.pone.0085024) - Del Fabbro et al 2013
   * [Trimming of sequence reads alters RNA-Seq gene expression estimates](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-0956-2) - Wiliams et al 2016
-* Slides: Ant data (Allyson)
+* [Slides: Ant data (Allyson)](https://drive.google.com/file/d/1hefCypJnRuTUE8Vob9ghvRnz4cODJX74/view?usp=sharing)
 * [[Lab: DNA I - Read QC and trimming]]
 
 ### Class 8. Tuesday, September 20, Short Read Variation II (In person.) 
