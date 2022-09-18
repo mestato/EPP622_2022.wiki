@@ -117,6 +117,7 @@ Work on Test 1.
 
 ### Class 8. Tuesday, September 20, Short Read Variation II (In person.) 
 * Read Mapping and SCP - [Slides](https://docs.google.com/presentation/d/1yudck9OB-04D8aGgRJEYsxPIZTobkuoPPT7NlIxcVyg/edit?usp=sharing)
+  * [Technology dictates algorithms: recent developments in read alignment](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02443-7) - Alser 2021
 * [[Lab: DNA II - Read mapping and loops]]
 
 ### Class 9. Thursday, September 22, Short Read Variation III (In person.) 
