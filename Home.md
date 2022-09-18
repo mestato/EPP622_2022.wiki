@@ -116,7 +116,7 @@ Work on Test 1.
 * [Class and Lab Recording](https://utk.instructuremedia.com/embed/bd9efd86-512a-4df8-a4fe-b4970f86ffa1)
 
 ### Class 8. Tuesday, September 20, Short Read Variation II (In person.) 
-* Slides: Read Mapping and GBS (Meg)
+* Read Mapping and SCP - [Slides](https://docs.google.com/presentation/d/1yudck9OB-04D8aGgRJEYsxPIZTobkuoPPT7NlIxcVyg/edit?usp=sharing)
 * [[Lab: DNA II - Read mapping and loops]]
 
 ### Class 9. Thursday, September 22, Short Read Variation III (In person.) 
