@@ -122,7 +122,7 @@ Work on Test 1.
 
 ### Class 9. Thursday, September 22, Short Read Variation III (In person.) 
 * Slides: Variant Calling  (Meg)
-* Lab: DNA III - SNP Calling and shell scripts
+* Lab: DNA III - [[GATK]]
 
 ### Class 10. Tuesday, September 27, Short Read Variation IV (In person.) 
 * ABD2: FAIR and databases (Meg or recording)
