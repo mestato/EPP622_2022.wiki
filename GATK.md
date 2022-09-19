@@ -97,7 +97,10 @@ But what we actually want to do is call the SNPs/indels using GVCF mode. This wi
         -bamout <your_read_set>_sorted.RG.realigned.bam
 ```
 
-Copy your output file to a common directory
+Compare the .vcf and the .g.vcf files. How are they different?
+
+
+Copy your gvcf output file to a common directory
 ```
 cp <your_read_set>.g.vcf 
 /pickett_shared/teaching/EPP622_Fall2022/analysis/GCVFs
@@ -120,5 +123,56 @@ do
 done
 ```
 
+## IGV
+
+Copy these files to your computer
+* reference genome
+* reference genome index (*fai)
+* <your_read_set>_sorted.RG.bam
+* <your_read_set>_sorted.RG.bam.bai
+* <your_read_set>_sorted.RG.realigned.bam
+* <your_read_set>_sorted.RG.realigned.bam.bai
+* <your_read_set>.vcf
+
+View on the online IGV.
+* Are the SNPs in the vcf file supported by read evidence?
+* Can you find an example of read realignment by GATK?
+
+## Combine and recall SNPs across the whole group of samples
+
+```
+mkdir 5_gatk_combine
+cd 5_gatk_combine/
+```
+Lets look at how many samples we have.
+
+```
+ls /pickett_shared/teaching/EPP622_Fall2022/analysis/GVCFs
+```
+
+
+We are going to use CombineGVCFs. But if you have a very large study, you should consider GenomicsDBImport. 
+
+CombineGVCFs wants every individual gvcf listed in a specific way with its own parameter flag. Lets write a for loop to generate that text
+
+```
+ln -s /pickett_shared/teaching/EPP622_Fall2022/analysis/GVCFs/*g.vcf .
+
+echo "/pickett_shared/software/gatk-4.2.6.1/gatk CombineGVCFs \\
+        -R UNIL_Sinv_3.0.fasta \\"
+
+for f in *g.vcf 
+do
+        echo "-variant $f \\"
+done
+
+echo "-O solenopsis_combined.g.vcf.gz"
+```
+
+That should give you something similar to
+
+```
+
+```
 
 
