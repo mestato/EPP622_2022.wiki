@@ -35,12 +35,12 @@ Now, we are almost ready! Load `bwa` and `samtools` using `spack`. The output of
 spack load bwa
 spack load samtools@1.9%gcc@8.4.1
 
-bwa mem -t 6 \ #-t is used to specify the number of threads to run the job (bwa)
+bwa mem -t 3 \ #-t is used to specify the number of threads to run the job (bwa)
 solenopsis_genome_index/UNIL_Sinv_3.0.fasta \ #the reference genome
 <your_assigned_read_set>-trimmed.fastq \
 | samtools view -bh \ #view is used to convert files, -bh converts the file to BAM (binary) with a header
 | samtools sort \ #sorts the BAM file
--@ 6 \ #number of threads to run the job (samtools)
+-@ 3 -m 4G \ #number of threads to run the job and memory per thread(samtools)
 -o <your_assigned_read_set>_sorted.bam #the outfile 
 ```
 Once the command stops running, you can extract stats from your sorted.bam file using `samtools flagstat` and output to a separate file.
@@ -94,8 +94,9 @@ do
     bwa mem -t 6 \
     solenopsis_genome_index/UNIL_Sinv_3.0.fasta \
     ${basename}-trimmed.fastq \
-    | samtools sort -bh \
-    -@ 6 \
+    | samtools view -bh \
+    | samtools sort \
+    -@ 3 -m 4G \
     -o ${basename}_sorted.bam
 
 done
@@ -115,7 +116,7 @@ do
     ${basename}_2-trimmed.fastq \ #hardcode in "_2" 
     | samtools view -bh \
     | samtools sort \
-    -@ 6 \
+    -@ 3 -m 4G \
     -o ${basename}_sorted.bam
 
 done
