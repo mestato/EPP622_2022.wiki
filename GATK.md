@@ -1,3 +1,5 @@
+We are following GATK Best practices described here: [https://gatk.broadinstitute.org/hc/en-us/articles/360035535932-Germline-short-variant-discovery-SNPs-Indels-](https://gatk.broadinstitute.org/hc/en-us/articles/360035535932-Germline-short-variant-discovery-SNPs-Indels-)
+
 ## Add Read Groups to BAM file.
 
 This is adding something to the bam files, so we'll do this in your 3_bwa folder
@@ -143,6 +145,9 @@ View on the online IGV.
 ```
 mkdir 5_gatk_combine
 cd 5_gatk_combine/
+ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta
+ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta.fai
+ln -s ../4_gatk/UNIL_Sinv_3.0.dict .
 ```
 Lets look at how many samples we have.
 
@@ -159,7 +164,7 @@ CombineGVCFs wants every individual gvcf listed in a specific way with its own p
 ln -s /pickett_shared/teaching/EPP622_Fall2022/analysis/GVCFs/*g.vcf .
 
 echo "/pickett_shared/software/gatk-4.2.6.1/gatk CombineGVCFs \\
-        -R UNIL_Sinv_3.0.fasta \\"
+-R UNIL_Sinv_3.0.fasta \\"
 
 for f in *g.vcf 
 do
@@ -172,7 +177,84 @@ echo "-O solenopsis_combined.g.vcf.gz"
 That should give you something similar to
 
 ```
-
+/pickett_shared/software/gatk-4.2.6.1/gatk CombineGVCFs \
+-R UNIL_Sinv_3.0.fasta \
+-variant SRR6922148.g.vcf \
+-variant SRR6922194.g.vcf \
+-variant SRR6922233.g.vcf \
+-variant SRR6922241.g.vcf \
+-variant SRR6922276.g.vcf \
+-variant SRR6922278.g.vcf \
+-variant SRR6922291.g.vcf \
+-variant SRR6922294.g.vcf \
+-variant SRR6922306.g.vcf \
+-variant SRR6922308.g.vcf \
+-variant SRR6922309.g.vcf \
+-variant SRR6922311.g.vcf \
+-variant SRR6922314.g.vcf \
+-variant SRR6922315.g.vcf \
+-variant SRR6922316.g.vcf \
+-variant SRR6922318.g.vcf \
+-variant SRR6922319.g.vcf \
+-variant SRR6922320.g.vcf \
+-variant SRR6922321.g.vcf \
+-variant SRR6922354.g.vcf \
+-variant SRR6922399.g.vcf \
+-variant SRR6922446.g.vcf \
+-variant SRR6922447.g.vcf \
+-variant SRR6922448.g.vcf \
+-variant SRR6922449.g.vcf \
+-variant SRR6922451.g.vcf \
+-variant SRR6922454.g.vcf \
+-variant SRR6922470.g.vcf \
+-O solenopsis_combined.g.vcf.gz
 ```
 
+Run that. You should now have a solenopsis_combined.g.vcf.gz file. Lets recall all the variants
+```
+/pickett_shared/software/gatk-4.2.6.1/gatk --java-options "-Xmx10g" GenotypeGVCFs \
+   -R UNIL_Sinv_3.0.fasta  \
+   -V solenopsis_combined.g.vcf.gz \
+  -O solenopsis_combined.vcf.gz
+```
 
+Lets look at how many snps we have
+```
+spack load bcftools
+bcftools stats solenopsis_combined.vcf.gz > solenopsis_combined.vcf.stats.txt
+```
+
+These SNPs are unfiltered and probably have many false positives. The next recommended step is variant quality score recalibration (VQSR), however, that depends on high-quality sets of known variants to use as training. We don't have that, so we will do some hard threshold filtering. Lets start with a basic depth and quality value filtering
+
+```
+/pickett_shared/software/gatk-4.2.6.1/gatk VariantFiltration \
+        -R UNIL_Sinv_3.0.fasta  \
+        -V solenopsis_combined.vcf.gz \
+        -O solenopsis_combined.Basicfilters.vcf.gz \
+        -filter-name "basic_filter" -filter "QUAL > 20.0 && DP > 5"
+```
+
+Here are [recommended filtering parameters](https://gatk.broadinstitute.org/hc/en-us/articles/360035532412-Can-t-use-VQSR-on-non-model-organism-or-small-dataset) from GATK with more [explanation here](https://gatk.broadinstitute.org/hc/en-us/articles/360035890471-Hard-filtering-germline-short-variants). We don't have time but you would ideally split out indels and snps, then apply independent filters as described in the article.
+```
+/pickett_shared/software/gatk-4.2.6.1/gatk VariantFiltration \
+        -R UNIL_Sinv_3.0.fasta  \
+        -V solenopsis_combined.vcf.gz \
+        -O solenopsis_combined.GATKfilters.vcf.gz \
+        -filter-name "QD_filter" -filter "QD < 2.0" \
+        -filter-name "FS_filter" -filter "FS > 60.0" \
+        -filter-name "MQ_filter" -filter "MQ < 40.0" \
+        -filter-name "SOR_filter" -filter "SOR > 4.0" 
+```
+
+* QD = QualByDepth
+* FS = FisherStrand - filter for strand bias
+* SOR = StrandOddsRatio
+* MQ = RMSMappingQuality
+
+Use bcftools stats to look at your filtered files. how are they different from the unfiltered and from each ohter? The tool only marks sites that do not pass, it does not remove them from the file. So lets get stats on only passing variants
+```
+bcftools stats -f "PASS,." solenopsis_combined.vcf.gz >solenopsis_combined.vcf.stats.txt
+bcftools stats -f "PASS,." solenopsis_combined.Basicfilters.vcf.gz >solenopsis_combined.Basicfilters.vcf.stats.txt
+bcftools stats -f "PASS,." solenopsis_combined.GATKfilters.vcf.gz >solenopsis_combined.GATKfilters.vcf.stats.txt
+grep 'number of SNPs:' *stats.txt
+```
