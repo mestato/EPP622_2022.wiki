@@ -98,6 +98,20 @@ Skewer is installed locally on sphinx therefore, we won't have to use Spack to l
 
 _Note: Here we use Q 30 as an illustrative example because the data is already very high quality. In some instances, Q 30 may be considered on the more strict end of trimming thresholds (see Del Fabbro et al. 2013)._
 
+Say you wanted to trim all the files using a for loop. Here is an example of how to do that:
+```
+for f in *fastq
+do
+	BASE=$( basename $f | sed 's/_1.fastq//g')
+	echo $BASE
+
+	/sphinx_local/software/skewer/skewer \
+	-t 2 -l 95 -Q 30 \
+	-x AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG \
+	$f -o $BASE.trimmed.fastq 
+done
+```
+
 ## 5. Run fastqc on trimmed files
 
 Now that we have trimmed our sequence file, let's check it's quality using fastqc. So, go back to your personal directory and make a new directory -
