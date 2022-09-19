@@ -15,7 +15,7 @@ The next step of this process is to download the reference genome and index it. 
 bwa index <your_organism_ref_genome.fasta>
 ```
 
-Let's copy the _Solenopsis_ genome and index files to our working directories for easier access. First, create a new directory within your `3_bwa` directory (called `solenopsis_genome_index` and then symbolically link all the necessary files.
+Let's copy the _Solenopsis_ genome and index files to our working directories for easier access. First, create a new directory within your `3_bwa` directory (called `solenopsis_genome_index`) and then symbolically link all the necessary files.
 
 ```
 mkdir solenopsis_genome_index
@@ -38,8 +38,7 @@ spack load samtools@1.9%gcc@8.4.1
 bwa mem -t 6 \ #-t is used to specify the number of threads to run the job (bwa)
 solenopsis_genome_index/UNIL_Sinv_3.0.fasta \ #the reference genome
 <your_assigned_read_set>-trimmed.fastq \
-| samtools view -bh \ #view is used to convert files, -bh converts the file to BAM (binary) with a header
-| samtools sort \ #sorts the BAM file
+| samtools sort -bh \ #sorts the BAM file
 -@ 6 \ #number of threads to run the job (samtools)
 -o <your_assigned_read_set>_sorted.bam #the outfile 
 ```
@@ -49,7 +48,7 @@ Once the command stops running, you can extract stats from your sorted.bam file 
 samtools flagstat <your_assigned_read_set>_sorted.bam > <your_assigned_read_set>_sorted.stats
 ```
 
-Open up your sorted.stats file using `cat` to view various statistics. You may notice the % of reads mapped, and this value may be very high (>99% reads mapped). While this statistic does correctly report the number of reads mapped, the percentage is wrong because `bwa` only counts reads that map to the reference as input reads. 
+Open up your sorted.stats file using `cat` to view various statistics. You may notice the % of reads mapped, and this value may be very high (>99% reads mapped). However, the percentage is wrong because `bwa` only counts reads that map to the reference as input reads. 
 
 To rectify this, we can use the `bc` calculator tool to calculate the total number of reads from our assigned fastq file, and use this as the denominator to calculate the correct % for mapped reads.
 
@@ -61,9 +60,9 @@ echo $(cat <your_assigned_read_set>-trimmed.fastq | wc -l)/4 | bc
 
 # For your reference - Using loops to run `bwa` (or any program) on multiple files.
 
-In this lab, you are running each program on a single file. In reality, you will have dozens of files, and typing out the command for each file is tedious and cumbersome. Instead, we can adapt our code to iterate through all our files with a few modifications. 
+In this lab, you are running each program on a single file. In reality, you will have dozens of files, and typing out the command for each file is tedious and cumbersome. Instead, we can use a for loop to run a program through all our files.
 
-The first thing we need to do is extract the basename from each of the files. We can do this using `sed`; also known as "stream editor", `sed` is incredibly powerful, as it can be used to replace, search, insert, or delete items in a file.  
+The first thing we need to do is extract the base name from each of the files. We can do this using `sed`; also known as "stream editor", `sed` is incredibly powerful, as it can be used to replace, search, insert, or delete items in a file.  
 
 **NOTE**: although these scripts use `bwa`, you can adapt these scripts to any program you want to run.
 
@@ -94,8 +93,7 @@ do
     bwa mem -t 6 \
     solenopsis_genome_index/UNIL_Sinv_3.0.fasta \
     ${basename}-trimmed.fastq \
-    | samtools view -bh \
-    | samtools sort \
+    | samtools sort -bh \
     -@ 6 \
     -o ${basename}_sorted.bam
 
@@ -114,12 +112,11 @@ do
     solenopsis_genome_index/UNIL_Sinv_3.0.fasta \
     ${basename}_1-trimmed.fastq \ #hardcode in "_1" 
     ${basename}_2-trimmed.fastq \ #hardcode in "_2" 
-    | samtools view -bh \
-    | samtools sort \
+    | samtools sort -bh \
     -@ 6 \
     -o ${basename}_sorted.bam
 
 done
 ```
 
-As a note, the above command won't execute with our current setup because we are working with single-end data, but hopefully, this guide will help any future analysis you may have where you have to run many files through a program. 
+As a note, the above command won't execute with our current setup because we are working with single-end data. 
