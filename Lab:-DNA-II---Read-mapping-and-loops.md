@@ -63,57 +63,87 @@ echo $(cat <your_assigned_read_set>-trimmed.fastq | wc -l)/4 | bc
 
 In this lab, you are running each program on a single file. In reality, you will have dozens of files, and typing out the command for each file is tedious and cumbersome. Instead, we can use a for loop to run a program through all our files.
 
+To exemplify this, I created a directory with 3 fastq files (SRR6922148_1, SRR6922291_1, and SRR6922311_1) and the _Solenopsis_ index files located here: `/pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/for_loop_exercise`. Change into your personal working directory and copy this new directory into it. Make sure to use the recursive flag (-r) to copy the directory and all its contents.
+
+```
+cd /pickett_shared/teaching/EPP622_Fall2022/analysis/<your_utk_username>
+cp -r /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/for_loop_exercise .
+```
+
+We will be putting the commands inside a script. Next, open `nano` and create a script. Name it whatever you want, but make sure it's relevant to your task and it ends in `.sh`. Here is what I named mine:
+
+```
+cd for_loop_exercise/
+nano bwa.sh
+```
+
 The first thing we need to do is extract the base name from each of the files. We can do this using `sed`; also known as "stream editor", `sed` is incredibly powerful, as it can be used to replace, search, insert, or delete items in a file.  
 
 **NOTE**: although these scripts use `bwa`, you can adapt these scripts to any program you want to run.
 
 ```
-for file in *-trimmed.fastq
+for file in *.fastq
 do
-    basename=$(echo "$file" | sed 's/-trimmed.fastq//')
+    basename=$(echo "$file" | sed 's/.fastq//')
     echo $file
     echo $basename
 done
 ```
 
-The `sed 's/_1.fastq//'` part of the command substitutes (the "s") the "-trimmed.fastq" part of the filename with nothing (notice the emptiness between the slashes). So if I were to run this script on my assigned file (instructor is SRR6922470, yours will be different), my results would be:
+The `sed 's/.fastq//'` part of the command substitutes (the "s") the ".fastq" part of the filename with nothing (notice the emptiness between the slashes). Execute the script by typing `bash bwa.sh`. It will print the original name of the file (`echo $file`), followed by the new-and-improved basename (`$echo basename`).
 
 ```
-SRR6922470_1-trimmed.fastq
-SRR6922470_1
+SRR6922148_1.fastq
+SRR6922148_1
+SRR6922291_1.fastq
+SRR6922291_1
+SRR6922311_1.fastq
+SRR6922311_1
 ```
 
-Now, let's combine this new code with our old `bwa` code. Note that the only thing that changes is the first part of the input and output files will be ${basename} instead of the file's name hardcoded in our previous example.
+Now, let's modify and combine this new code with our old `bwa` code. Also, you can add your software packages here instead of loading before running the script. In comparison to our original `bwa` run in the lab session, note that the only thing that changes is the first part of the input and output files will be now be ${basename} instead of the file's name hardcoded in. 
 
 ```
-for file in *-trimmed.fastq
+for file in *.fastq
 do
-    basename=$(echo "$file" | sed 's/-trimmed.fastq//')
+    basename=$(echo "$file" | sed 's/.fastq//')
+    echo $file
     echo $basename
 
+    spack load bwa
+    spack load samtools@1.9%gcc@8.4.1
+
     bwa mem -t 6 \
     solenopsis_genome_index/UNIL_Sinv_3.0.fasta \
-    ${basename}-trimmed.fastq \
+    ${basename}.fastq \
     | samtools view -bh \
     | samtools sort \
     -@ 3 -m 4G \
     -o ${basename}_sorted.bam
 
+
 done
 ```
 
-This above code works great if you have single-end reads, but what about paired-end? You can use `sed` on the forward read (_1) to get the read accession ID only (SRR###) and then hardcode in "_1" and "_2" for the forward and reverse reads, respectively. Let's see an example:
+This above code works great if you have single-end reads, but what about paired-end? You can use `sed` on the forward read (_1) to get the read accession ID only (SRR###) and then hardcode in "_1" and "_2" for the forward and reverse reads, respectively. 
+
+**NOTE**: this example will not work with our _Solenopsis_ data, as they are single-end reads. Feel free to adapt this template with your own paired-end data to see it in action!
+
+Let's see an example:
 
 ```
-for file in *_1-trimmed.fastq
+for file in *_1.fastq
 do
-    basename=$(echo "$file" | sed 's/_1-trimmed.fastq//') 
+    basename=$(echo "$file" | sed 's/_1.fastq//') 
     echo $basename #you will get SRR### instead of SRR###_1 like in the previous example
 
+    spack load bwa
+    spack load samtools@1.9%gcc@8.4.1
+
     bwa mem -t 6 \
     solenopsis_genome_index/UNIL_Sinv_3.0.fasta \
-    ${basename}_1-trimmed.fastq \ #hardcode in "_1" 
-    ${basename}_2-trimmed.fastq \ #hardcode in "_2" 
+    ${basename}_1.fastq \ #hardcode in "_1" 
+    ${basename}_2.fastq \ #hardcode in "_2" 
     | samtools view -bh \
     | samtools sort \
     -@ 3 -m 4G \
@@ -121,5 +151,3 @@ do
 
 done
 ```
-
-As a note, the above command won't execute with our current setup because we are working with single-end data. 
