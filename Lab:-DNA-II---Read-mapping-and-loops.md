@@ -59,8 +59,6 @@ echo $(cat <your_assigned_read_set>-trimmed.fastq | wc -l)/4 | bc
 ```
 % reads mapped = (total # of reads mapped from flagstat)/(total number of reads from bc command) * 100
 
-# Add Read Groups (?)
-
 # For your reference - Using loops to run `bwa` (or any program) on multiple files.
 
 In this lab, you are running each program on a single file. In reality, you will have dozens of files, and typing out the command for each file is tedious and cumbersome. Instead, we can adapt our code to iterate through all our files with a few modifications. 
