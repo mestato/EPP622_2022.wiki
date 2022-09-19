@@ -108,7 +108,7 @@ do
 	/sphinx_local/software/skewer/skewer \
 	-t 2 -l 95 -Q 30 \
 	-x AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG \
-	$f -o $BASE.trimmed.fastq 
+	$f -o $BASE 
 done
 ```
 
