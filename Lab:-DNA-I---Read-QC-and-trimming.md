@@ -26,6 +26,7 @@ The _S. invicta_ RAD data we are using for the labs comes from this [project](ht
 |Rebecca Smith|SRR6922448|1053520|Alejandra, Argentina
 |Jennifer Chandler|SRR6922316 |913465 |Alejandra, Argentina
 |Garrett Franklin|SRR6922314|533098| Alejandra, Argentina
+|Triston Walsh| SRR6922320| 683277| Alejandra, Argentina 
 |Zane Smith|SRR6922276|1111463|El Recreo, Argentina
 |Peter Tandy|SRR6922278|1223105|El Recreo, Argentina
 |Bryce Trull|SRR6922291|1154914|El Recreo, Argentina
