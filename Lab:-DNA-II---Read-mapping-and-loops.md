@@ -38,7 +38,8 @@ spack load samtools@1.9%gcc@8.4.1
 bwa mem -t 6 \ #-t is used to specify the number of threads to run the job (bwa)
 solenopsis_genome_index/UNIL_Sinv_3.0.fasta \ #the reference genome
 <your_assigned_read_set>-trimmed.fastq \
-| samtools sort -bh \ #sorts the BAM file
+| samtools view -bh \ #view is used to convert files, -bh converts the file to BAM (binary) with a header
+| samtools sort \ #sorts the BAM file
 -@ 6 \ #number of threads to run the job (samtools)
 -o <your_assigned_read_set>_sorted.bam #the outfile 
 ```
