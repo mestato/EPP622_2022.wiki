@@ -113,7 +113,8 @@ do
     solenopsis_genome_index/UNIL_Sinv_3.0.fasta \
     ${basename}_1-trimmed.fastq \ #hardcode in "_1" 
     ${basename}_2-trimmed.fastq \ #hardcode in "_2" 
-    | samtools sort -bh \
+    | samtools view -bh \
+    | samtools sort \
     -@ 6 \
     -o ${basename}_sorted.bam
 
