@@ -119,6 +119,7 @@ Work on Test 1.
 * Read Mapping and SCP - [Slides](https://docs.google.com/presentation/d/1yudck9OB-04D8aGgRJEYsxPIZTobkuoPPT7NlIxcVyg/edit?usp=sharing)
   * [Technology dictates algorithms: recent developments in read alignment](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02443-7) - Alser 2021
 * [[Lab: DNA II - Read mapping and loops]]
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/898e65be-5c05-41ff-b46c-19b85f97312f)
 
 ### Class 9. Thursday, September 22, Short Read Variation III (In person.) 
 * Slides: Variant Calling  (Meg)
