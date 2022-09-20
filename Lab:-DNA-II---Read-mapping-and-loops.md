@@ -35,12 +35,12 @@ Now, we are almost ready! Load `bwa` and `samtools` using `spack`. The output of
 spack load bwa
 spack load samtools@1.9%gcc@8.4.1
 
-bwa mem -t 3 \ 
-solenopsis_genome_index/UNIL_Sinv_3.0.fasta \ 
+bwa mem -t 3 \
+solenopsis_genome_index/UNIL_Sinv_3.0.fasta \
 <your_assigned_read_set>-trimmed.fastq \
-| samtools view -bSh \ 
-| samtools sort \ 
--@ 3 -m 4G \ 
+| samtools view -bSh \
+| samtools sort \
+-@ 3 -m 4G \
 -o <your_assigned_read_set>_sorted.bam 
 ```
 * `-t` is used to specify the number of threads to run the job (bwa) 
