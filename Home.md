@@ -122,8 +122,12 @@ Work on Test 1.
 * [Class & Lab Recording](https://utk.instructuremedia.com/embed/898e65be-5c05-41ff-b46c-19b85f97312f)
 
 ### Class 9. Thursday, September 22, Short Read Variation III (In person.) 
-* Slides: Variant Calling  (Meg)
+* Variant Calling- [Slides](https://docs.google.com/presentation/d/15GFUjBB0_KLy_hnn_IbnZyuQCuNUmxeJL77n4HeUc1g/edit?usp=sharing)  
 * Lab: DNA III - [[GATK]]
+* Resources
+  * [More about the GATK pipeline we used in class](https://gatk.broadinstitute.org/hc/en-us/articles/360035535932-Germline-short-variant-discovery-SNPs-Indels-)
+  * [More about HaplotypeCaller](https://gatk.broadinstitute.org/hc/en-us/articles/360035531412)
+  * New option - [DeepVariant](https://github.com/google/deepvariant)
 
 ### Class 10. Tuesday, September 27, Short Read Variation IV (In person.) 
 * ABD2: FAIR and databases (Meg or recording)
