@@ -128,6 +128,7 @@ Work on Test 1.
   * [More about the GATK pipeline we used in class](https://gatk.broadinstitute.org/hc/en-us/articles/360035535932-Germline-short-variant-discovery-SNPs-Indels-)
   * [More about HaplotypeCaller](https://gatk.broadinstitute.org/hc/en-us/articles/360035531412)
   * New option - [DeepVariant](https://github.com/google/deepvariant)
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/21fb7271-d803-4efa-9ac4-6fab52495e0d)
 
 ### Class 10. Tuesday, September 27, Short Read Variation IV (In person.) 
 * ABD2: FAIR and databases (Meg or recording)
