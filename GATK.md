@@ -112,12 +112,12 @@ Example for loop:
 ```
 for f in *_sorted.RG.bam
 do
-        BASE=$( basename $f | sed 's/_sorted.RG.bam*//g' )
+        BASE=$( basename $f | sed 's/-trimmed_sorted.RG.bam*//g' )
         echo "BASE $BASE"
 
         /pickett_shared/software/gatk-4.2.6.1/gatk HaplotypeCaller \
         -R UNIL_Sinv_3.0.fasta \
-        -I ${BASE}_sorted.RG.bam \
+        -I $f \
         -O ${BASE}.g.vcf \
         -ERC GVCF \
         -bamout ${BASE}_sorted.RG.realigned.bam
