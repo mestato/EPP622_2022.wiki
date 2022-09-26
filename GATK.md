@@ -146,7 +146,7 @@ View on the online IGV.
 mkdir 5_gatk_combine
 cd 5_gatk_combine/
 ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta
-ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta.fai
+ln -s ../4_gatk/UNIL_Sinv_3.0.fasta.fai
 ln -s ../4_gatk/UNIL_Sinv_3.0.dict .
 ```
 Lets look at how many samples we have.
