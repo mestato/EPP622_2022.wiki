@@ -243,13 +243,18 @@ Here are [recommended filtering parameters](https://gatk.broadinstitute.org/hc/e
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 60.0" \
         -filter-name "MQ_filter" -filter "MQ < 40.0" \
-        -filter-name "SOR_filter" -filter "SOR > 4.0" 
+        -filter-name "SOR_filter" -filter "SOR > 4.0" \
+        -filter-name "MQRankSum" -filter "MQRankSum < -12.5" \
+        -filter-name "ReadPosRankSum" -filter "ReadPosRankSum < -8.0" 
 ```
+The latter two give a warning, but its still working fine according to the GATK forum.
 
 * QD = QualByDepth
 * FS = FisherStrand - filter for strand bias
 * SOR = StrandOddsRatio
 * MQ = RMSMappingQuality
+* MQRankSum = MappingQualityRankSumTest
+* ReadPosRankSum
 
 Use bcftools stats to look at your filtered files. how are they different from the unfiltered and from each ohter? The tool only marks sites that do not pass, it does not remove them from the file. So lets get stats on only passing variants
 ```
