@@ -228,8 +228,8 @@ These SNPs are unfiltered and probably have many false positives. The next recom
 ```
 /pickett_shared/software/gatk-4.2.6.1/gatk VariantFiltration \
         -R UNIL_Sinv_3.0.fasta  \
-        -V solenopsis_combined.vcf.gz \
-        -O solenopsis_combined.Basicfilters.vcf.gz \
+        -V solenopsis_combined.vcf \
+        -O solenopsis_combined.Basicfilters.vcf \
         -filter-name "basic_filter" -filter "QUAL > 20.0 && DP > 5"
 ```
 
@@ -237,8 +237,8 @@ Here are [recommended filtering parameters](https://gatk.broadinstitute.org/hc/e
 ```
 /pickett_shared/software/gatk-4.2.6.1/gatk VariantFiltration \
         -R UNIL_Sinv_3.0.fasta  \
-        -V solenopsis_combined.vcf.gz \
-        -O solenopsis_combined.GATKfilters.vcf.gz \
+        -V solenopsis_combined.vcf \
+        -O solenopsis_combined.GATKfilters.vcf \
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 60.0" \
         -filter-name "MQ_filter" -filter "MQ < 40.0" \
