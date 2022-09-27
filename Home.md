@@ -133,6 +133,7 @@ Work on Test 1.
 ### Class 10. Tuesday, September 27, Short Read Variation IV (In person.) 
 * ABD2: FAIR and databases (Meg or recording)
 * Lab: DNA IV - Finsh GATK and IGV, lab linked above
+* [Lab Recording - Finish GATK and IGV](https://utk.instructuremedia.com/embed/2e64925e-df99-44ca-b5c4-79a389be2d8a)
 * Reading
   * [Variant Review with the Integrative Genomics Viewer (Robinson et al. 2017)](https://aacrjournals.org/cancerres/article/77/21/e31/662624/Variant-Review-with-the-Integrative-Genomics)
 
