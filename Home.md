@@ -133,6 +133,8 @@ Work on Test 1.
 ### Class 10. Tuesday, September 27, Short Read Variation IV (In person.) 
 * ABD2: FAIR and databases (Meg or recording)
 * Lab: DNA IV - IGV, SNPEff
+* Reading
+  * [Variant Review with the Integrative Genomics Viewer (Robinson et al. 2017)](https://aacrjournals.org/cancerres/article/77/21/e31/662624/Variant-Review-with-the-Integrative-Genomics)
 
 ### Class 11. Thursday, September 29 (No class. Work on Test 2. Consider attending PRC.) 
 * ASSIGNMENT 2 
