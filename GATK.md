@@ -104,8 +104,7 @@ Compare the .vcf and the .g.vcf files. How are they different?
 
 Copy your gvcf output file to a common directory
 ```
-cp <your_read_set>.g.vcf 
-/pickett_shared/teaching/EPP622_Fall2022/analysis/GCVFs
+cp <your_read_set>.g.vcf /pickett_shared/teaching/EPP622_Fall2022/analysis/GVCFs
 ```
 
 Example for loop:
