@@ -139,6 +139,7 @@ Work on Test 1.
 
 ### Class 11. Thursday, September 29 (No class. Work on Test 2. Consider attending PRC.) 
 * ASSIGNMENT 2 
+* [[Tutorial - signing up for Github, creating a repository, and creating/updating a wiki]]
 
 ### Class 12. Tuesday, October 4 (No class. Work on Test 2.)
 
