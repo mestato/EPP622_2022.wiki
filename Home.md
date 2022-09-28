@@ -140,6 +140,7 @@ Work on Test 1.
 ### Class 11. Thursday, September 29 (No class. Work on Test 2. Consider attending PRC.) 
 * ASSIGNMENT 2 
 * Github Wiki How-to
+  * [Creating a repo](https://docs.github.com/en/get-started/quickstart/create-a-repo)
   * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
   * [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
