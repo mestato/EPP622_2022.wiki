@@ -68,13 +68,16 @@ cd 4_gatk
 
 # Create a links to BAM file with read groups, its index, and the reference genome
 ln -s ../3_bwa/<your_read_set>_sorted.RG.bam .
+
 ln -s ../3_bwa/<your_read_set>_sorted.RG.bam.bai .
+
 ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta
 ```
 
 Prepare Reference for GATK
 ```
 /pickett_shared/software/gatk-4.2.6.1/gatk CreateSequenceDictionary -R UNIL_Sinv_3.0.fasta
+
 samtools faidx UNIL_Sinv_3.0.fasta
 ```
 
@@ -144,8 +147,11 @@ View on the online IGV.
 ```
 mkdir 5_gatk_combine
 cd 5_gatk_combine/
+
 ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/solenopsis_invicta/genome/UNIL_Sinv_3.0.fasta
+
 ln -s ../4_gatk/UNIL_Sinv_3.0.fasta.fai
+
 ln -s ../4_gatk/UNIL_Sinv_3.0.dict .
 ```
 Lets look at how many samples we have.
@@ -214,7 +220,7 @@ Run that. You should now have a solenopsis_combined.g.vcf.gz file. Lets recall a
 /pickett_shared/software/gatk-4.2.6.1/gatk --java-options "-Xmx10g" GenotypeGVCFs \
    -R UNIL_Sinv_3.0.fasta  \
    -V solenopsis_combined.g.vcf.gz \
-  -O solenopsis_combined.vcf.gz
+   -O solenopsis_combined.vcf.gz
 ```
 
 Lets look at how many snps we have
@@ -258,7 +264,9 @@ The latter two give a warning, but its still working fine according to the GATK 
 Use bcftools stats to look at your filtered files. how are they different from the unfiltered and from each ohter? The tool only marks sites that do not pass, it does not remove them from the file. So lets get stats on only passing variants
 ```
 bcftools stats -f "PASS,." solenopsis_combined.vcf.gz >solenopsis_combined.vcf.stats.txt
+
 bcftools stats -f "PASS,." solenopsis_combined.Basicfilters.vcf.gz >solenopsis_combined.Basicfilters.vcf.stats.txt
+
 bcftools stats -f "PASS,." solenopsis_combined.GATKfilters.vcf.gz >solenopsis_combined.GATKfilters.vcf.stats.txt
 grep 'number of SNPs:' *stats.txt
 ```
