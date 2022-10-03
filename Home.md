@@ -150,7 +150,7 @@ Work on Test 1.
 
 ### Class 13. Tuesday, October 11, Long Reads I (In person.)
 * Slides: Long Reads 
-* Lab: Long Reads I - QC and Assembly
+* Lab: Long Reads I - [[QC and Assembly]]
 
 ### Class 14. Thursday, October 13, Long Reads II (In person.)
 * Slides: Genomes (Meg)
