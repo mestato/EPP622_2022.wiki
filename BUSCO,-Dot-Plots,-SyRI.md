@@ -15,7 +15,7 @@ busco -i Dogwood_hap1.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap1.BUS
 busco -i Dogwood_hap2.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap2.BUSCO
 ```
 
-## Dot Plot
+# Dot Plot
 D-Geneous is the online web tool to generate dot plot comparison between two genomes. Similarity, repetition, inversions and breaks can be assessed through the plot.
 ```
 Input Files: Hap1 and Hap2 Fasta
@@ -23,7 +23,7 @@ Input Files: Hap1 and Hap2 Fasta
 D-Geneous can be accessed at: https://dgenies.toulouse.inra.fr/
 ``` 
 
-## SyRI
+# SyRI
 SyRI predicts genome relatedness between whole genome assemblies. SyRI identifies structural rearrangements, deletions and local variations.
 ```
 ln -s ../Dogwood_hap1.fasta .
