@@ -14,3 +14,9 @@ ln -s ../Dogwood_hap2.fasta .
 busco -i Dogwood_hap1.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap1.BUSCO
 busco -i Dogwood_hap2.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap2.BUSCO
 ```
+
+## Dot Plot
+D-Geneous is the online web tool to generate dot plot comparison between two genomes. Similarity, repetition, inversions and breaks can be assessed through the plot.
+```
+D-Geneous can be accessed at: https://dgenies.toulouse.inra.fr/
+``` 
