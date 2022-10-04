@@ -154,11 +154,11 @@ Work on Test 1.
 
 ### Class 14. Thursday, October 13, Long Reads II (In person.)
 * Slides: Genomes (Meg)
-* Lab: Long Reads II - BUSCO, Dot Plots, SyRI
+* Lab: Long Reads II - [[BUSCO, Dot Plots, SyRI]]
 
 ### Class 15. Tuesday, October 18, Long Reads III (In person.)
 * Slides: Pangenomes (Meg)
-* Lab: Long Reads III - Mapping, Structural Variants
+* Lab: Long Reads III - [[Mapping, Structural Variants]]
 
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
 * Slides: Comparative Genomics (Meg)
