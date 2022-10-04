@@ -22,3 +22,43 @@ Input Files: Hap1 and Hap2 Fasta
 
 D-Geneous can be accessed at: https://dgenies.toulouse.inra.fr/
 ``` 
+
+## SyRI
+SyRI predicts genome relatedness between whole genome assemblies. SyRI identifies structural rearrangements, deletions and local variations.
+```
+ln -s ../Dogwood_hap1.fasta .
+ln -s ../Dogwood_hap2.fasta .
+
+## Alignment of Hap1 and Hap2 using Minimap
+/pickett_centaur/software/minimap2/minimap2
+        -ax asm5 \
+        --eqx \
+        -o Dogwood_hap1-vs-hap2.sam \
+        -t 2 \
+        Dogwood_hap1.fasta \
+        Dogwood_hap2.fasta \
+        >& minimap2_output
+
+## Convert SAM into BAM format
+samtools view -b -@ 10 Dogwood_hap1-vs-hap2.sam > Dogwood_hap1-vs-hap2.bam
+
+##Delete the SAM file to save space
+rm Dogwood_hap1-vs-hap2.sam
+
+## Install SyRI via Conda
+conda create -n syri_env -c bioconda syri
+conda activate syri
+
+## Running SyRI on BAM file
+syri \
+     -c Dogwood_hap1-vs-hap2.bam \
+     -r Dogwood_hap1.fasta \
+     -q Dogwood_hap2.fasta \
+     -F B --cigar --nc 30
+
+## SyRI needs plotsr to generate Image
+conda install -c bioconda plotsr
+
+## Plot Figure
+plotsr syri.out Dogwood_hap1.fasta Dogwood_hap2.fasta -o Dogwood_Hap1-vs-Hap2.png -H 8 -W 5 -d 300
+```
