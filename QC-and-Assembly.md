@@ -64,20 +64,26 @@ These are the names of my PacBio data files:
 
 <img width="425" alt="Screen Shot 2022-10-04 at 10 12 04 AM" src="https://user-images.githubusercontent.com/59701737/193843038-33abe6c3-b5bb-4486-80df-a00ed9e9bb95.png">
 
-Because each file takes a while for longqc to work through, it's easier to go through the files with a for loop like below. The {f%%_m*} part of the for loop strips everything after _m from the file name to make the folders CherBrave_Run1, CherBrave_Run2, and CherBrave_Run3.
+Because each file takes a while for longqc to work through, it's easier to go through the files with a for loop like below.
 ```
 ## don't actually do for class; this is just an example
 ## you would symbolically link all of your fastq.gz files
 for f in *.fastq.gz
 do
     python /sphinx_local/software/LongQC/longQC.py sampleqc \
-    -x pb-hifi \ ## not an option in their documentation, but if you look at their script it's an option
-    -p 15 \ ## number of threads
-    -d \ ## makes minimap run in parallel to go faster
-    -o ${f%%_m*}_output \ ## makes a new folder for each starting input file; can't already exist in directory
-    $f ## input file
+    -x pb-hifi \
+    -p 15 \
+    -d \ 
+    -o ${f%%_m*}_output \ 
+    $f 
 done
 ```
+* `-x` selects which mode you want to run it in. pb-hifi isn't an option in their actual documentation, but if you look at the actual python script it is.
+* `-p` number of threads
+* `-d` makes minimap run in parallel; speeds up process
+* `-o` name of output folder to generate and put results in and can't already exist in directory; The {f%%_m*} part of the for loop strips everything after _m from the file name to make the folders CherBrave_Run1, CherBrave_Run2, and CherBrave_Run3.
+* `input file` name of file (can be a .bam or .fastq) to run longqc on
+
 ### Copying QC to Desktop
 
 Instead let's just copy the output web summaries of longqc and fastqc to our laptops to look at them.
@@ -99,16 +105,23 @@ We use Hifiasm for genome assembly, which incorporates HiFi and Hi-C data to gen
 ## Just an example; don't run this for class
 ## Open up a screen session and run:
 <location of hifiasm>/hifiasm \
-	-o Cornus_florida_CherokeeBrave_v.3.0.0 \ # prefix for output files
-	-t 40 \ # number of threads
-	--hg-size 1541m \ # estimated size of haploid genome
-	--h1 CherBrave_sp22227_S3HiC_R1.fastq.gz \ # Hi-C forward reads
-	--h2 CherBrave_sp22227_S3HiC_R2.fastq.gz \ # Hi-C reverse reads
-	CherBrave_Run1_m64310e_211208_183918.fastq.gz \ # pacbio hifi reads
-	CherBrave_Run2_m54334Ue_211217_062947.fastq.gz \ # pacbio hifi reads
-	CherBrave_Run3_m54334Ue_220211_075016.fastq.gz \ # pacbio hifi reads
-	>& hifiasm_output.txt # write the the standard output to hifiasm_output.txt
+	-o Cornus_florida_CherokeeBrave_v.3.0.0 \
+	-t 40 \
+	--hg-size 1541m \
+	--h1 CherBrave_sp22227_S3HiC_R1.fastq.gz \
+	--h2 CherBrave_sp22227_S3HiC_R2.fastq.gz \
+	CherBrave_Run1_m64310e_211208_183918.fastq.gz \
+	CherBrave_Run2_m54334Ue_211217_062947.fastq.gz \
+	CherBrave_Run3_m54334Ue_220211_075016.fastq.gz \
+	>& hifiasm_output.txt
 ```
+* `-o` prefix for output files
+* `-t` number of threads
+* `--hg-size` estimated size of haploid genome
+* `--h1` Hi-C forward reads
+* `--h2` Hi-C reverse reads
+* `input` PacBio Hifi reads (CherBrave_Run1-3)
+* `>&` writes the standard output to hifiasm_output.txt
 
 Check out [this documentation](https://hifiasm.readthedocs.io/en/latest/interpreting-output.html) for more information on the output files. Note it will output .gfa files, which are assembly graphs and will need to be converted to fasta files. This could be done by:
 ```
