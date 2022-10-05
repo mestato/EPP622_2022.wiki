@@ -23,7 +23,7 @@ cd 1_longqc
 One way to set up a conda environment is with a .yml file. So let's set one up for longqc.
 
 ```
-nano environment.yml
+nano longqc_env.yml
 ```
 
 Paste this into the file:
@@ -50,7 +50,7 @@ Save and quit.
 Now to actually create and activate the environment:
 
 ```
-conda env create -f environment.yml 
+conda env create -f longqc_env.yml
 
 conda activate longqc_env
 ```
@@ -89,7 +89,7 @@ done
 Instead let's just copy the output web summaries of longqc and fastqc to our laptops to look at them.
 
 ```
-## navigate to somewhere you want to save the QC reports
+## navigate to where you want to save the QC reports on your laptop
 scp <your username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/1_longqc/*html .
 ```
 If you are you using a mac with zsh shell, this will probably throw an error about no matches being found, if that's the case you can just wrap *html in quotes like this:
