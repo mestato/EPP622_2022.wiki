@@ -2,22 +2,52 @@
 
 A cultivar of _Cornus florida_ 'Cherokee Brave' (a flowering dogwood) was sequenced with PacBio Hifi and Hi-C methods with the goal of assembling a high quality, haplotype resolved genome assembly. Here's an [intro slideshow](https://docs.google.com/presentation/d/1XssSIfJan_PgyaLmcvbBLXw-JBrfMx6gwRqaysUg6Uk/edit?usp=sharing).
 
-Make a new folder in your analysis directory called long_read
+## Installing conda
+
+Before we can check out our data, we need to install and setup conda in order to run the needed software. Conda is an open source package and environment management system that can run on most operating systems (including our linux servers). It was originally designed for python, but can package and distribute software for any language. It can quickly install, run, and update packages and their dependencies. If a different version of python or a specific software is needed, conda can handle this as an environment management system as well. For more information, please check out [conda's website](https://docs.conda.io/en/latest/) or [this software carpentry lesson](https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/).
+
+We're just going to install miniconda.
+
+Navigate back to your home directory. This can be done with just `cd` and you know you're in your home directory if `pwd` returns:
+`/home/<your username>`
+
+Once you're sure you're in your home directory run:
+
+```bash
+wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.12.0-Linux-x86_64.sh
+``` 
+Note: This will set up conda for you for any of our servers, but if you ever need to install it again, make sure there is not a more current version of miniconda. This can be checked [here](https://docs.conda.io/en/latest/miniconda.html#linux-installers). 
+
+Then, run the script - 
+```bash
+bash Miniconda3-latest-Linux-x86_64.sh
+```
+Conda will be installed. You will have to log out and then log back in. Then, in order to correctly use Bioconda, run these commands (you have to run these just once) -
+```bash
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+conda config --set channel_priority strict
+```
+
+## QC with longqc and fastqc
+
+Now that we have conda installed and configured, we can think about looking at our raw data. You should always look at your raw data prior to doing anything with it! We won't actually be running QC softwares due to thread constraints, but we'll still talk about them:) Hi-C is a form of Illumina sequencing, so fastqc can be used to assess those reads just like you did with the ant dataset. Lucky for us, the company that did the Hi-C sequencing for us sent along the fastqc report, so we don't have to run it. To assess Hifi data, we use a program called longqc, which we have directly installed on sphinx. It is python based and requires a variety of dependencies. 
+
+Setting up a conda environment with those dependencies installed best reproducible way to get the dependent packages we need and run the software again in the future. This allows you to just activate the environment and be able to use that software again. Creating individual environments for packages/softwares also ensures that there's no conflicting versions of dependencies. For more information on conda environments please see [this](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands) or the [working with environments](https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/02-working-with-environments/index.html) portion of the software carpentry lesson.
+
+Make a new folder in your analysis directory called long_read. 
 ```
 mkdir long_read
 cd long_read
 ```
-## QC with longqc and fastqc
 
-Always look at your raw data prior to doing anything with it! We won't actually be running QC softwares due to thread constraints, but we'll still talk about them:) Hi-C is a form of Illumina sequencing, so fastqc can be used to assess those reads just like you did with the ant dataset. Lucky for us, the company that did the Hi-C sequencing for us sent along the fastqc report, so we don't have to run it. To assess Hifi data, we use a program called longqc, which we have directly installed on sphinx. It is python based and requires a variety of dependencies. 
-
-Setting up a conda environment with those dependencies installed best reproducible way to install the dependent packages and run the software again in the future. This allows you to just activate the environment and be able to use that software again. Creating individual environments for packages/softwares also ensures that there's no conflicting versions of dependencies. For more information on conda environments please see [this](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-with-commands).
-
-First let's make a folder for our longqc analysis.
+And within the long_read folder let's make a folder for our longqc analysis.
 ```
 mkdir 1_longqc
 cd 1_longqc
 ```
+
 ### Setting up a conda environment
 
 One way to set up a conda environment is with a .yml file. So let's set one up for longqc.
