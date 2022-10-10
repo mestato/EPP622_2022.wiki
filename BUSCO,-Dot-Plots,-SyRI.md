@@ -22,7 +22,7 @@ D-Geneous is the online web tool to generate dot plot comparison between two gen
 ```
 Input Files: Hap1 and Hap2 Fasta
 
-D-Geneous can be accessed at: [here](https://dgenies.toulouse.inra.fr/)
+D-Geneous can be accessed at: https://dgenies.toulouse.inra.fr/
 ``` 
 
 # SyRI
