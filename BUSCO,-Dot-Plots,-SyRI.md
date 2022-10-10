@@ -42,6 +42,7 @@ ln -s ../Dogwood_hap2.fasta .
         >& minimap2_output
 
 ## Convert SAM into BAM format
+spack load /r67sol
 samtools view -b -@ 10 Dogwood_hap1-vs-hap2.sam > Dogwood_hap1-vs-hap2.bam
 
 ##Delete the SAM file to save space
