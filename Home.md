@@ -162,7 +162,7 @@ Work on Test 1.
 
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
 * Slides: Comparative Genomics (Meg)
-* Lab: Long Reads IV - Orthofinder, McScanX
+* Lab: Long Reads IV - [[Comparing other genomes with Syri and RIdeogram]]
 
 ### Class 17. Tuesday, October 25, ISAAC (In person.)
 * Slides: ISAAC (Meg)
