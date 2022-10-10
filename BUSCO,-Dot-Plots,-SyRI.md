@@ -15,6 +15,8 @@ ln -s ../Dogwood_hap2.fasta .
 
 busco -i Dogwood_hap1.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap1.BUSCO
 busco -i Dogwood_hap2.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap2.BUSCO
+
+conda deactivate
 ```
 
 # Dot Plot
@@ -59,9 +61,13 @@ syri \
      -q Dogwood_hap2.fasta \
      -F B --cigar --nc 30
 
+conda deactivate
+
 ## SyRI needs plotsr to generate Image
-conda install -c bioconda plotsr
+conda create -n plotsr install -c bioconda plotsr
 
 ## Plot Figure
-plotsr syri.out Dogwood_hap1.fasta Dogwood_hap2.fasta -o Dogwood_Hap1-vs-Hap2.png -H 8 -W 5 -d 300
+plotsr --sr syri.out --genomes genomes.txt -o Dogwood_Hap1-vs-Hap2_Chr9.png -H 8 -W 5 -d 300
+
+conda deactivate
 ```
