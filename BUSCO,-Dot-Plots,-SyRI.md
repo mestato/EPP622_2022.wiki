@@ -67,6 +67,8 @@ conda deactivate
 conda create -n plotsr install -c bioconda plotsr
 
 ## Plot Figure
+conda activate plotsr
+
 plotsr --sr syri.out --genomes genomes.txt -o Dogwood_Hap1-vs-Hap2_Chr9.png -H 8 -W 5 -d 300
 
 conda deactivate
