@@ -149,7 +149,8 @@ Work on Test 1.
 ### Thursday, October 6 (No class. UTK Holiday.)
 
 ### Class 13. Tuesday, October 11, Long Reads I (In person.)
-* Slides: Long Reads 
+* Slides: [Long Reads](https://docs.google.com/presentation/d/1S6e2Cb_78EYZCTGVQHkHcVDFgfhA0Ef7nLzr2whW6Lc/edit?usp=sharing)
+* Reading: [Opportunities and challenges in long-read sequencing data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1935-5) - Amarasinghe 2020
 * Lab: Long Reads I - [[QC and Assembly]]
 
 ### Class 14. Thursday, October 13, Long Reads II (In person.)
