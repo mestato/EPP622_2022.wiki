@@ -152,6 +152,7 @@ Work on Test 1.
 * Slides: [Long Reads](https://docs.google.com/presentation/d/1S6e2Cb_78EYZCTGVQHkHcVDFgfhA0Ef7nLzr2whW6Lc/edit?usp=sharing)
 * Reading: [Opportunities and challenges in long-read sequencing data analysis](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-1935-5) - Amarasinghe 2020
 * Lab: Long Reads I - [[QC and Assembly]]
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/48b16912-bb2b-40f4-a320-837e65f29e32)
 
 ### Class 14. Thursday, October 13, Long Reads II (In person.)
 * Slides: Genomes (Meg)
