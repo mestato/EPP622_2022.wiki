@@ -34,7 +34,7 @@ ln -s ../Dogwood_hap1.fasta .
 ln -s ../Dogwood_hap2.fasta .
 
 ## Alignment of Hap1 and Hap2 using Minimap
-/pickett_centaur/software/minimap2/minimap2
+/sphinx_local/software/minimap2-2.24_x64-linux/minimap2 \
         -ax asm5 \
         --eqx \
         -o Dogwood_hap1-vs-hap2.sam \
