@@ -59,7 +59,7 @@ syri \
      -c Dogwood_hap1-vs-hap2.bam \
      -r Dogwood_hap1.fasta \
      -q Dogwood_hap2.fasta \
-     -F B --cigar --nc 30
+     -F B --cigar --nc 3
 
 conda deactivate
 
