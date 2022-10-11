@@ -131,8 +131,6 @@ done
 
 This above code works great if you have single-end reads, but what about paired-end? You can use `sed` on the forward read (_1) to get the read accession ID only (SRR###) and then hardcode in "_1" and "_2" for the forward and reverse reads, respectively. 
 
-**NOTE**: this example will not work with our _Solenopsis_ data, as they are single-end reads. Feel free to adapt this template with your own paired-end data to see it in action!
-
 Let's see an example:
 
 ```
@@ -155,3 +153,4 @@ do
 
 done
 ```
+**NOTE**: this example will not work with our _Solenopsis_ data, as they are single-end reads. Feel free to adapt this template with your own paired-end data to see it in action!
