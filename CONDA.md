@@ -38,3 +38,10 @@ conda env list
 conda env remove -n <env_name>
 ```
 
+## 7. Restore older version of an environment
+```
+conda list --revisions
+
+conda install --rev <revision no. you want to restore>
+```
+
