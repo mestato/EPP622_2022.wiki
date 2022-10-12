@@ -20,3 +20,21 @@ conda install <package_name==version>
 
 eg: conda install numpy==1.11
 ```
+
+## 4. List packages in current environment
+```
+conda list -n myenv
+```
+
+## 5. List all environments
+```
+conda env list
+
+# Asterisk (*) is present infront of current environment you are in.
+```
+
+## 6. Remove an Environment
+```
+conda env remove -n <env_name>
+```
+
