@@ -28,7 +28,6 @@ Conda will be installed. You will have to log out and then log back in. Then, in
 conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
-conda config --set channel_priority strict
 ```
 
 ## QC with longqc and fastqc
