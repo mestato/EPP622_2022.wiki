@@ -156,7 +156,7 @@ Work on Test 1.
 
 ### Class 14. Thursday, October 13, Long Reads II (In person.)
 * Slides: Genomes (Meg)
-* Lab: Long Reads II - [[BUSCO, Dot Plots, SyRI]]
+* Lab: Long Reads II - [CONDA](https://github.com/mestato/EPP622_2022/wiki/CONDA) ; [[BUSCO, Dot Plots, SyRI]]
 
 ### Class 15. Tuesday, October 18, Long Reads III (In person.)
 * Slides: Pangenomes (Meg)
