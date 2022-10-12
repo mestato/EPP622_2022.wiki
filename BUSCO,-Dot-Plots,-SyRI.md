@@ -64,7 +64,7 @@ syri \
 conda deactivate
 
 ## SyRI needs plotsr to generate Image
-conda create -n plotsr install -c bioconda plotsr
+conda create -n plotsr -c bioconda plotsr
 
 ## Plot Figure
 conda activate plotsr
