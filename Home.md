@@ -157,7 +157,9 @@ Work on Test 1.
 ### Class 14. Thursday, October 13, Long Reads II (In person.)
 * Slides: [Reference Genomes](https://docs.google.com/presentation/d/1RTfdotb2wcKT8WCw2w7s5hnaa24TYDuCIhKQR30YNfw/edit?usp=sharing)
 * Reading
-  * [The Human Pangenome Project: a global resource to map genomic diversity](https://www.nature.com/articles/s41586-022-04601-8)
+  * [Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm](https://www.nature.com/articles/s41592-020-01056-5) Cheng et al 2021
+  * [BUSCO: Assessing Genome Assembly and Annotation Completeness](https://pubmed.ncbi.nlm.nih.gov/31020564/) - Mathieu Seppey et al 2019
+  * [The Human Pangenome Project: a global resource to map genomic diversity](https://www.nature.com/articles/s41586-022-04601-8) - Wang et al. 2022
 * Lab: Long Reads II - [CONDA](https://github.com/mestato/EPP622_2022/wiki/CONDA) ; [[BUSCO, Dot Plots, SyRI]]
 
 ### Class 15. Tuesday, October 18, Long Reads III (In person.)
