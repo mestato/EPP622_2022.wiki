@@ -84,4 +84,3 @@ plotsr --sr syri.out --genomes genomes.txt -o Dogwood_Hap1-vs-Hap2_Chr9.png -H 8
 
 conda deactivate
 ```
-**NOTE**: the 'genomes.txt' file needed to create the Syri figure is located here: `/pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/5_SyRI`
