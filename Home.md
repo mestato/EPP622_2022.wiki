@@ -162,6 +162,7 @@ Work on Test 1.
   * [The Human Pangenome Project: a global resource to map genomic diversity](https://www.nature.com/articles/s41586-022-04601-8) - Wang et al. 2022
 * Lab: Long Reads II - [CONDA](https://github.com/mestato/EPP622_2022/wiki/CONDA) ; [[BUSCO, Dot Plots, SyRI]]
 * [Class Recording](https://utk.instructuremedia.com/embed/dcf0462e-9adc-4285-9405-cdff4507ab22)
+* [Lab Recording](https://utk.instructuremedia.com/embed/4d169fa8-20ba-4e06-b523-0381ca11be0c)
 
 ### Class 15. Tuesday, October 18, Long Reads III (In person.)
 * Slides: Pangenomes (Meg)
