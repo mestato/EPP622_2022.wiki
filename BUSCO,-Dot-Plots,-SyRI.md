@@ -3,6 +3,11 @@ Slides for this lab are [here](https://docs.google.com/presentation/d/1afYRKdutX
 # BUSCO
 BUSCO stands for Benchmarking Universal Single-Copy Orthologs. BUSCO is the tool used to measure completeness of the genome, transcriptome assemblies. Genes used for this assessment are selected from orthologous groups, present in 90% of the species as single-copy orthologs.
 
+```
+mkdir 4_Busco
+cd 4_Busco
+```
+
 ## Install BUSCO 
 ```
 conda create -n busco -c conda-forge -c bioconda busco=5.3.2
@@ -30,6 +35,9 @@ D-Geneous can be accessed at: https://dgenies.toulouse.inra.fr/
 # SyRI
 SyRI predicts genome relatedness between whole genome assemblies. SyRI identifies structural rearrangements, deletions and local variations.
 ```
+mkdir 5_Syri
+cd Syri
+
 ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap1_subset_9.fa .
 ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap2_subset_9.fa .
 
@@ -65,6 +73,9 @@ conda deactivate
 
 ## SyRI needs plotsr to generate Image
 conda create -n plotsr -c bioconda plotsr
+
+## Copy the "genome.txt" file for plotsr to current directory
+cp /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/5_SyRI/genomes.txt .
 
 ## Plot Figure
 conda activate plotsr
