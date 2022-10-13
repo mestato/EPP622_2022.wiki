@@ -155,7 +155,9 @@ Work on Test 1.
 * [Class & Lab Recording](https://utk.instructuremedia.com/embed/48b16912-bb2b-40f4-a320-837e65f29e32)
 
 ### Class 14. Thursday, October 13, Long Reads II (In person.)
-* Slides: Genomes (Meg)
+* Slides: [Reference Genomes](https://docs.google.com/presentation/d/1RTfdotb2wcKT8WCw2w7s5hnaa24TYDuCIhKQR30YNfw/edit?usp=sharing)
+* Reading
+  * [The Human Pangenome Project: a global resource to map genomic diversity](https://www.nature.com/articles/s41586-022-04601-8)
 * Lab: Long Reads II - [CONDA](https://github.com/mestato/EPP622_2022/wiki/CONDA) ; [[BUSCO, Dot Plots, SyRI]]
 
 ### Class 15. Tuesday, October 18, Long Reads III (In person.)
