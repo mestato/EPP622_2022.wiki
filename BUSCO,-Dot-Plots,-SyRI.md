@@ -10,11 +10,11 @@ conda activate busco
 ```
 Lets Run BUSCO
 ```
-ln -s ../Dogwood_hap1.fasta .
-ln -s ../Dogwood_hap2.fasta .
+ln -s ../pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap1_subset_9.fa .
+ln -s ../pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap2_subset_9.fa .
 
-busco -i Dogwood_hap1.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap1.BUSCO
-busco -i Dogwood_hap2.fasta -m genome -l embryophyta -c 2 --out Dogwood_hap2.BUSCO
+busco -i hap1_subset_9.fa -m genome -l embryophyta -c 2 --out Dogwood_hap1.BUSCO
+busco -i hap2_subset_9.fa -m genome -l embryophyta -c 2 --out Dogwood_hap2.BUSCO
 
 conda deactivate
 ```
@@ -39,8 +39,8 @@ ln -s ../Dogwood_hap2.fasta .
         --eqx \
         -o Dogwood_hap1-vs-hap2.sam \
         -t 2 \
-        Dogwood_hap1.fasta \
-        Dogwood_hap2.fasta \
+        hap1_subset_9.fa \
+        hap2_subset_9.fa \
         >& minimap2_output
 
 ## Convert SAM into BAM format
@@ -57,8 +57,8 @@ conda activate syri
 ## Running SyRI on BAM file
 syri \
      -c Dogwood_hap1-vs-hap2.bam \
-     -r Dogwood_hap1.fasta \
-     -q Dogwood_hap2.fasta \
+     -r hap1_subset_9.fa \
+     -q hap2_subset_9.fa \
      -F B --cigar --nc 3
 
 conda deactivate
