@@ -30,8 +30,8 @@ D-Geneous can be accessed at: https://dgenies.toulouse.inra.fr/
 # SyRI
 SyRI predicts genome relatedness between whole genome assemblies. SyRI identifies structural rearrangements, deletions and local variations.
 ```
-ln -s ../Dogwood_hap1.fasta .
-ln -s ../Dogwood_hap2.fasta .
+ln -s ../pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap1_subset_9.fa .
+ln -s ../pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap2_subset_9.fa .
 
 ## Alignment of Hap1 and Hap2 using Minimap
 /sphinx_local/software/minimap2-2.24_x64-linux/minimap2 \
