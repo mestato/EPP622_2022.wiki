@@ -53,7 +53,7 @@ ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap2_s
 
 ## Convert SAM into BAM format
 spack load /r67sol
-samtools view -b -@ 10 Dogwood_hap1-vs-hap2.sam > Dogwood_hap1-vs-hap2.bam
+samtools view -b -@ 1 Dogwood_hap1-vs-hap2.sam > Dogwood_hap1-vs-hap2.bam
 
 ##Delete the SAM file to save space
 rm Dogwood_hap1-vs-hap2.sam
