@@ -22,6 +22,7 @@ ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/raw_data/CherBrave_Run1
 spack load /r67sol
 samtools view -b -@ 1 Dogwood_SV_hap1.sam > Dogwood_SV_hap1.bam
 samtools sort -@ 1 Dogwood_SV_hap1.bam -o Dogwood_SV_hap1.sorted.bam
+samtools index Dogwood_SV_hap1.sorted.bam
 
 conda create -n sniffles
 conda activate sniffles
