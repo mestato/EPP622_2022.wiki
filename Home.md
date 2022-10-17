@@ -46,6 +46,10 @@ Thursday | December 1 |   | No class. Work on Test 4.
 
 ## Course Materials
 
+[[Class 1 - 6]] Linux CLI Intro
+
+[[Class 7 - 12]] Short reads and variation
+
 
 ### Class 1. Thursday, August 25 Command Line I (Online Only. Consider attending PRC). 
 Topics:
