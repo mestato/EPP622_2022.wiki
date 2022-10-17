@@ -29,3 +29,13 @@ conda install sniffles=2.0
 
 sniffles --input Dogwood_SV_hap1.sorted.bam --vcf Dogwood_SV_hap1.vcf -t 2
 ```
+
+## VCF Stats
+```
+spack load bcftools
+bcftools stats Dogwood_SV_hap1.vcf > Dogwood_SV_hap1.vchk
+plot-vcfstats Dogwood_SV_hap1.vchk -p plots/
+```
+
+## IGV: to view the SV's.
+It's a GUI software that can be installed on your computer using the link: [IGV (Integrative Genomics Viewer)](https://software.broadinstitute.org/software/igv/download)
