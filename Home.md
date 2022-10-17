@@ -68,7 +68,11 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * [Lab Recording](https://utk.instructuremedia.com/embed/4d169fa8-20ba-4e06-b523-0381ca11be0c)
 
 ### Class 15. Tuesday, October 18, Long Reads III (In person.)
-* Slides: Pangenomes (Meg)
+* Slides: [Pangenomes](https://docs.google.com/presentation/d/1xd9xaXHPeH5OMiKUOeIw32tmIc_qsHU3zz7ptWrIU5g/edit?usp=sharing)
+* Reading
+  * [Computational pan-genomics: status, promises and challenges](https://academic.oup.com/bib/article/19/1/118/2566735) - The Computational Pan-Genomics Consortium, 2018
+  * [Plant pan-genomes are the new reference](https://www.nature.com/articles/s41477-020-0733-0) - Bayer et al 2020
+  * [Super-Pangenome by Integrating the Wild Side of a Species for Accelerated Crop Improvement](https://www.sciencedirect.com/science/article/pii/S136013851930281X - Khan et al 2020
 * Lab: Long Reads III - [[Mapping, Structural Variants]]
 
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
