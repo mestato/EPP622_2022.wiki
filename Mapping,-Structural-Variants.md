@@ -29,12 +29,18 @@ conda activate sniffles
 conda install sniffles=2.0
 
 sniffles --input Dogwood_SV_hap1.sorted.bam --vcf Dogwood_SV_hap1.vcf -t 2
+conda deactivate
 ```
 
 ## VCF Stats
 ```
+conda create -n tabix -c bioconda tabix 
+conda activate tabix
+bgzip Dogwood_SV_hap1.vcf
+tabix Dogwood_SV_hap1.vcf.gz
+
 spack load bcftools
-bcftools stats Dogwood_SV_hap1.vcf > Dogwood_SV_hap1.vchk
+bcftools stats Dogwood_SV_hap1.vcf.gz > Dogwood_SV_hap1.vchk
 plot-vcfstats Dogwood_SV_hap1.vchk -p plots/
 ```
 
