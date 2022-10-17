@@ -38,6 +38,7 @@ conda create -n tabix -c bioconda tabix
 conda activate tabix
 bgzip Dogwood_SV_hap1.vcf
 tabix Dogwood_SV_hap1.vcf.gz
+conda deactivate
 
 spack load bcftools
 bcftools stats Dogwood_SV_hap1.vcf.gz > Dogwood_SV_hap1.vchk
