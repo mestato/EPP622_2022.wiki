@@ -10,73 +10,19 @@ Download [RStudio](https://www.rstudio.com/products/rstudio/download/). Scroll a
 
 It should detect whether you're using mac or windows.
 
-## Syri to compare flowering and kousa dogwood
-
-Make a new directory in your `long_read` directory
-```
-mkdir 7_syri_kousa
-cd 7_syri_kousa
-```
-Link files
-
-```
-ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap1_subset_9.fa .
-ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/7_syri_kousa/K2_1.0.0_Hap1_Chr09.fasta .
-```
-Align kousa dogwood chromosome 9 to flowering dogwood chromosome 9 with minimap2.
-```
-/sphinx_local/software/minimap2-2.24_x64-linux/minimap2 \
-        -ax asm5 \
-        --eqx \
-        -o florida_hap1-vs-kousa_hap1.sam \
-        -t 2 \
-        hap1_subset_9.fa \
-        K2_1.0.0_Hap1_Chr09.fasta \
-        >& minimap2_output
-```
-Convert SAM into BAM format
-```
-spack load /r67sol
-samtools view -b -@ 1 florida_hap1-vs-kousa_hap1.sam > florida_hap1-vs-kousa_hap1.bam
-```
-Delete the SAM file to save space
-```
-rm florida_hap1-vs-kousa_hap1.sam
-```
-Running SyRI on BAM file
-```
-conda activate syri
-
-syri \
-     -c florida_hap1-vs-kousa_hap1.bam \
-     -r hap1_subset_9.fa \
-     -q K2_1.0.0_Hap1_Chr09.fasta \
-     -F B --cigar --nc 3
-
-conda deactivate
-```
-Copy the `genomes.txt` file to your directory.
-```
-cp /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/7_syri_kousa/genomes.txt .
-```
-
-Plot figure with plotsr
-```
-conda activate plotsr
-
-plotsr --sr syri.out --genomes genomes.txt -o florida_hap1-vs-kousa_hap1_Chr9.png -H 8 -W 10 -d 300
-
-conda deactivate
-```
-
 ## Visualize _Nyssa sinensis_ vs. _Cornus florida_ 'Cherokee Brave' with RIdeogram
 
 Make another directory in your `long_read` folder
 
 ```
-mkdir 8_rideogram
-cd 8_rideogram
+mkdir 7_rideogram
+cd 7_rideogram
 ```
+Link the genomes to this folder
+```
+ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/7_rideogram/*fasta .
+```
+
 Align the _Nyssa sinensis_ genome to the _Cornus florida_ 'Cherokee Brave' genome with minimap2.
 ```
 /sphinx_local/software/minimap2-2.24_x64-linux/minimap2 \
@@ -101,4 +47,80 @@ python3 create_rideogram_paf_linkage.py
 Copy the .txt files to desktop (or wherever you want to save it) to be able to run RIdeogram in RStudio
 ```
 ## Run from a terminal opened up to your desktop
-scp <your username>:/
+scp <your username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis/<your username>/long_read/8_rideogram/*txt .
+
+## or if you have the zsh shell:
+scp <your username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis/<your username>/long_read/8_rideogram/'*txt' .
+```
+Open up RStudio and paste this into the Rscript:
+```
+require('RIdeogram')
+setwd('<your working directory>') 
+
+karyotype = read.table('Hap1-vs-nyssa.karyotype.txt', sep='\t', header=TRUE)
+links = read.table('Hap1-vs-nyssa.links.txt', sep='\t', header=TRUE)
+ideogram(karyotype = karyotype, synteny = links,  width = 340, output = "Hap1-vs-nyssa.svg")
+convertSVG("Hap1-vs-nyssa.svg", file="Hap1-vs-nyssa.png", device = "png")
+```
+You can get your working directory by typing `pwd` in the terminal you ran the scp command in.
+
+Each line can be run by doing Ctrl+Enter on a windows or Command+Enter on a mac. Inspect `Hap1-vs-nyssa.png`.
+
+## Visualize hap1 of _Cornus florida_ 'Cherokee Brave' vs. _Cornus kousa_ 'K2' with SyRI
+
+Make a new directory in your `long_read` directory
+```
+mkdir 8_syri_K2
+cd 8_syri_K2
+```
+Link files
+```
+ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap1_subset_9.fa .
+ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/8_syri_K2/K2_1.0.0_Hap1_Chr09.fasta .
+```
+Align K2 dogwood chromosome 9 to Cherokee Brave chromosome 9 with minimap2.
+```
+/sphinx_local/software/minimap2-2.24_x64-linux/minimap2 \
+        -ax asm5 \
+        --eqx \
+        -o ChBrave_hap1-vs-K2_hap1.sam \
+        -t 2 \
+        hap1_subset_9.fa \
+        K2_1.0.0_Hap1_Chr09.fasta \
+        >& minimap2_output
+```
+Convert SAM into BAM format
+```
+spack load /r67sol
+samtools view -b -@ 1 ChBrave_hap1-vs-K2_hap1.sam > ChBrave_hap1-vs-K2_hap1.bam
+```
+Delete the SAM file to save space
+```
+rm ChBrave_hap1-vs-K2_hap1.sam
+```
+Running SyRI on BAM file
+```
+conda activate syri
+
+syri \
+     -c ChBrave_hap1-vs-K2_hap1.bam \
+     -r hap1_subset_9.fa \
+     -q K2_1.0.0_Hap1_Chr09.fasta \
+     -F B --cigar --nc 3
+
+conda deactivate
+```
+Copy the `genomes.txt` file to your directory.
+```
+cp /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/8_syri_K2/genomes.txt .
+```
+
+Plot figure with plotsr
+```
+conda activate plotsr
+
+plotsr --sr syri.out --genomes genomes.txt -o ChBrave_hap1-vs-K2_hap1_Chr9.png -H 8 -W 10 -d 300
+
+conda deactivate
+```
+`scp` the png file to laptop to check out
