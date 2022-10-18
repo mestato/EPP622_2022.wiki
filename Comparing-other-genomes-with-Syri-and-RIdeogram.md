@@ -10,7 +10,8 @@ Download [RStudio](https://www.rstudio.com/products/rstudio/download/). Scroll a
 
 It should detect whether you're using mac or windows.
 
-## Visualize _Nyssa sinensis_ vs. _Cornus florida_ 'Cherokee Brave' with RIdeogram
+## RIdeogram
+### Visualize _Nyssa sinensis_ vs. _Cornus florida_ 'Cherokee Brave'
 
 Make another directory in your `long_read` folder
 
@@ -66,7 +67,8 @@ You can get your working directory by typing `pwd` in the terminal you ran the s
 
 Each line can be run by doing Ctrl+Enter on a windows or Command+Enter on a mac. Inspect `Hap1-vs-nyssa.png`.
 
-## Visualize hap1 of _Cornus florida_ 'Cherokee Brave' vs. _Cornus kousa_ 'K2' with SyRI
+## SyRI
+### Visualize chromosome 9 of _Cornus florida_ 'Cherokee Brave' vs. chromosome 9 of _Cornus kousa_ 'K2'
 
 Make a new directory in your `long_read` directory
 ```
