@@ -27,7 +27,7 @@ ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/7_rideogram/*f
 Align the _Nyssa sinensis_ genome to the _Cornus florida_ 'Cherokee Brave' genome with minimap2.
 ```
 /sphinx_local/software/minimap2-2.24_x64-linux/minimap2 \
-        -cx asm10 \
+        -cx asm20 \
         -t 3 \
         CherokeeBrave_3.0.0_Hap1.Chr.fasta \
         nyssa_genome.fasta  \
@@ -35,7 +35,7 @@ Align the _Nyssa sinensis_ genome to the _Cornus florida_ 'Cherokee Brave' genom
 ```
 Copy the create_rideogram python scripts. These custom scripts make the inputs for RIdeogram, which is an R package.
 ```
-cp /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/8_rideogram/*py .
+cp /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/7_rideogram/*py .
 ```
 Let's check them out and then run them!
 ```
@@ -45,13 +45,31 @@ nano create_rideogram_paf_linkage.py
 python3 create_rideogram_karyotype.py
 python3 create_rideogram_paf_linkage.py
 ```
-Copy the .txt files to desktop (or wherever you want to save it) to be able to run RIdeogram in RStudio
+
+Header of `create_rideogram_karyotype.py`:
+* `genome1_fasta`: name of target fasta file
+* `genome1_name`: name to represent the target genome; will be a label in the final figure
+* `genome1_prefix`: prefix of the chromosome number in target fasta file
+* `genome2_fasta`: name of query fasta file
+* `genome2_name`: name to represent the query genome; will be a label in the final figure
+* `genome2_prefix`: prefix of the chromosome number in query fasta file
+* `outname`: name of output file
+
+Header of `create_rideogram_paf_linkage.py`
+* `paf_file`: name of minimap2 output file (should be a .paf file)
+* `col0_prefix`: prefix of the first column in the .paf file (can figure this out with `head` or `less`)
+* `col5_prefix`: prefix of the sixth column in the .paf file (can also figure this out with `head` or `less`)
+* `out_file`: name of output file
+* `qual_val_filter`: minimap2 will assign a quality score to their alignments, this variable sets the minimum quality score of alignments to include in the final figure
+* `len_filter`: sets the minimum length of an alignment to include in the final figure
+
+Copy the output .txt files to desktop (or wherever you want to save it) to be able to run RIdeogram in RStudio
 ```
 ## Run from a terminal opened up to your desktop
-scp <your username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis/<your username>/long_read/8_rideogram/*txt .
+scp <your username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis/<your username>/long_read/7_rideogram/*txt .
 
 ## or if you have the zsh shell:
-scp <your username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis/<your username>/long_read/8_rideogram/'*txt' .
+scp <your username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP622_Fall2022/analysis/<your username>/long_read/7_rideogram/'*txt' .
 ```
 Open up RStudio and paste this into the Rscript:
 ```
@@ -80,32 +98,40 @@ Link files
 ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap1_subset_9.fa .
 ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/8_syri_K2/K2_1.0.0_Hap1_Chr09.fasta .
 ```
+We won't produce the .bam file in class, because it takes a little bit too long to run, but here are the steps you would follow:
+
 Align K2 dogwood chromosome 9 to Cherokee Brave chromosome 9 with minimap2.
 ```
+## Don't run this in class, it takes ~20 minutes to run with 3 cores, which is just a little too long for class
 /sphinx_local/software/minimap2-2.24_x64-linux/minimap2 \
         -ax asm5 \
         --eqx \
-        -o ChBrave_hap1-vs-K2_hap1.sam \
-        -t 2 \
+        -o ChBrave_chr9-vs-K2_chr9.sam \
+        -t 3 \
         hap1_subset_9.fa \
         K2_1.0.0_Hap1_Chr09.fasta \
         >& minimap2_output
-```
-Convert SAM into BAM format
-```
+
+## Convert SAM into BAM format
+
 spack load /r67sol
-samtools view -b -@ 1 ChBrave_hap1-vs-K2_hap1.sam > ChBrave_hap1-vs-K2_hap1.bam
+samtools view -b -@ 1 ChBrave_chr9-vs-K2_chr9.sam > ChBrave_chr9-vs-K2_chr9.bam
+
+## Delete the SAM file to save space
+
+rm ChBrave_chr9-vs-K2_chr9.sam
 ```
-Delete the SAM file to save space
+Instead we'll just link the .bam file to our folders
 ```
-rm ChBrave_hap1-vs-K2_hap1.sam
+ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/8_syri_K2/ChBrave_chr9-vs-K2_chr9.bam .
 ```
+
 Running SyRI on BAM file
 ```
 conda activate syri
 
 syri \
-     -c ChBrave_hap1-vs-K2_hap1.bam \
+     -c ChBrave_chr9-vs-K2_chr9.bam \
      -r hap1_subset_9.fa \
      -q K2_1.0.0_Hap1_Chr09.fasta \
      -F B --cigar --nc 3
@@ -121,7 +147,7 @@ Plot figure with plotsr
 ```
 conda activate plotsr
 
-plotsr --sr syri.out --genomes genomes.txt -o ChBrave_hap1-vs-K2_hap1_Chr9.png -H 8 -W 10 -d 300
+plotsr --sr syri.out --genomes genomes.txt -o ChBrave_chr9-vs-K2_chr9.png -H 8 -W 10 -d 300
 
 conda deactivate
 ```
