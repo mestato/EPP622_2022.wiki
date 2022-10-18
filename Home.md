@@ -78,6 +78,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
 * Slides: Comparative Genomics (Meg)
 * Lab: Long Reads IV - [[Comparing other genomes with Syri and RIdeogram]]
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/ac57357a-9841-45fa-b64f-c750b86c1e7c)
 
 ### Class 17. Tuesday, October 25, ISAAC (In person.)
 * Slides: ISAAC (Meg)
