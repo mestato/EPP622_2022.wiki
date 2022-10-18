@@ -22,7 +22,6 @@ Link files
 ```
 ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/4_busco/hap1_subset_9.fa .
 ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/7_syri_kousa/K2_1.0.0_Hap1_Chr09.fasta .
-
 ```
 Align kousa dogwood chromosome 9 to flowering dogwood chromosome 9 with minimap2.
 ```
