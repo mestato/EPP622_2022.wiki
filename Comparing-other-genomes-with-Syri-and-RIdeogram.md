@@ -1,6 +1,6 @@
 ## Background
 
-Today we'll be comparing chromosome 9 of hap 1 of our _Cornus florida_ (flowering dogwood) genome to chromosome 9 of hap1 of my _Cornus kousa_ (kousa dogwood) using syri and _Nyssa sinensis_ (chinese tupelo) genome using RIdeogram.
+Today we'll be comparing hap1 of the _Cornus florida_ 'Cherokee Brave' (flowering dogwood) genome to the _Nyssa sinensis_ (chinese tupelo) genome using RIdeogram as well comparing just chromosome 9 of our _Cornus florida_ 'Cherokee Brave' (flowering dogwood) genome to chromosome 9 of the _Cornus kousa_ 'K2' (kousa dogwood) genome I'm working on using SyRI.
 
 ## Install RStudio
 
