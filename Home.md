@@ -91,6 +91,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 20. Thursday, November 3, RNA I (In person.)
 * Slides: RNASeq 
 * Lab: RNASeq I - QC, Mapping w/ STAR
+* Screen
 
 ### Class 21. Tuesday, November 8, RNA II (In person.)
 * Slides: Project Design, GFF (Meg)
