@@ -74,11 +74,12 @@ Thursday | December 1 |   | No class. Work on Test 4.
   * [Plant pan-genomes are the new reference](https://www.nature.com/articles/s41477-020-0733-0) - Bayer et al 2020
   * [Super-Pangenome by Integrating the Wild Side of a Species for Accelerated Crop Improvement](https://www.sciencedirect.com/science/article/pii/S136013851930281X) - Khan et al 2020
 * Lab: Long Reads III - [[Mapping, Structural Variants]]
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/ac57357a-9841-45fa-b64f-c750b86c1e7c)
 
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
 * Slides: Comparative Genomics (Meg)
 * Lab: Long Reads IV - [[Comparing other genomes with Syri and RIdeogram]]
-* [Class & Lab Recording](https://utk.instructuremedia.com/embed/ac57357a-9841-45fa-b64f-c750b86c1e7c)
+* [Class & Lab Recording]
 
 ### Class 17. Tuesday, October 25, ISAAC (In person.)
 * Slides: ISAAC (Meg)
