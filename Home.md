@@ -72,7 +72,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * Reading
   * [Computational pan-genomics: status, promises and challenges](https://academic.oup.com/bib/article/19/1/118/2566735) - The Computational Pan-Genomics Consortium, 2018
   * [Plant pan-genomes are the new reference](https://www.nature.com/articles/s41477-020-0733-0) - Bayer et al 2020
-  * [Super-Pangenome by Integrating the Wild Side of a Species for Accelerated Crop Improvement](https://www.sciencedirect.com/science/article/pii/S136013851930281X - Khan et al 2020
+  * [Super-Pangenome by Integrating the Wild Side of a Species for Accelerated Crop Improvement](https://www.sciencedirect.com/science/article/pii/S136013851930281X) - Khan et al 2020
 * Lab: Long Reads III - [[Mapping, Structural Variants]]
 
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
