@@ -134,7 +134,7 @@ ln -s /pickett_shared/teaching/EPP622_Fall2022/long_read/analysis/8_syri_K2/ChBr
 
 Running SyRI on BAM file
 ```
-conda activate syri
+conda activate syri_env
 
 syri \
      -c ChBrave_chr9-vs-K2_chr9.bam \
