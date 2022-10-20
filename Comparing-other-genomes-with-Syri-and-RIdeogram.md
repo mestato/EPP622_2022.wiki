@@ -42,16 +42,6 @@ Let's check them out and then run them!
 nano create_rideogram_karyotype.py
 nano create_rideogram_paf_linkage.py
 ```
-We need biopython to run these, so let's set up a generic biopython environment
-```
-conda create -n biopython
-conda activate biopython
-conda install -c conda-forge biopython
-
-python3 create_rideogram_karyotype.py
-python3 create_rideogram_paf_linkage.py
-```
-
 Header of `create_rideogram_karyotype.py`:
 * `genome1_fasta`: name of target fasta file
 * `genome1_name`: name to represent the target genome; will be a label in the final figure
@@ -68,6 +58,16 @@ Header of `create_rideogram_paf_linkage.py`
 * `out_file`: name of output file
 * `qual_val_filter`: minimap2 will assign a quality score to their alignments, this variable sets the minimum quality score of alignments to include in the final figure
 * `len_filter`: sets the minimum length of an alignment to include in the final figure
+
+We need biopython to run these, so let's set up a generic biopython environment and then run it!
+```
+conda create -n biopython
+conda activate biopython
+conda install -c conda-forge biopython
+
+python3 create_rideogram_karyotype.py
+python3 create_rideogram_paf_linkage.py
+```
 
 Copy the output .txt files to desktop (or wherever you want to save it) to be able to run RIdeogram in RStudio
 ```
