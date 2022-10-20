@@ -89,6 +89,9 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * [Test 3](https://docs.google.com/document/d/1E-tdL7H1pcb_eNfBi0nw-kM8cEHduloJCTd99XQeqCQ/edit?usp=sharing) - Due midnight Nov 3
 * Lab: Long Reads IV - [[Comparing other genomes with Syri and RIdeogram]]
 * [Class & Lab Recording]
+* Screen
+  * [Screen instructions](https://www.gnu.org/software/screen/manual/html_node/index.html) - the FULL docs
+  * [Screen cheatsheet](https://gist.github.com/jctosta/af918e1618682638aa82) - one of many out there, more convenient for casual use
 
 ### Class 17. Tuesday, October 25, ISAAC (In person.)
 * Slides: ISAAC (Meg)
