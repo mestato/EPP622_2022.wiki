@@ -77,7 +77,8 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * [Class & Lab Recording](https://utk.instructuremedia.com/embed/ac57357a-9841-45fa-b64f-c750b86c1e7c)
 
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
-* Reading: Comparative Genomics
+* [Slides](https://docs.google.com/presentation/d/1wwiQCzOaLaMm-ALyIrNUnKMvnXuPmc1jOnDKuPpyHG0/edit?usp=sharing)
+* Reading: 
   * [Inferring synteny between genome assemblies: a systematic evaluation](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2026-4) - Liu et al 2018
   * [A comparative genomics multitool for scientific discovery and conservation](https://www.nature.com/articles/s41586-020-2876-6)- Zoonomia Consortium 2020
 * Software:
