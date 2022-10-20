@@ -77,7 +77,16 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * [Class & Lab Recording](https://utk.instructuremedia.com/embed/ac57357a-9841-45fa-b64f-c750b86c1e7c)
 
 ### Class 16. Thursday, October 20, Long Reads IV (In person.) 
-* Slides: Comparative Genomics (Meg)
+* Reading: Comparative Genomics
+  * [Inferring synteny between genome assemblies: a systematic evaluation](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2026-4) - Liu et al 2018
+  * [A comparative genomics multitool for scientific discovery and conservation](https://www.nature.com/articles/s41586-020-2876-6)- Zoonomia Consortium 2020
+* Software:
+  * Orthofinder: [OrthoFinder: phylogenetic orthology inference for comparative genomics](https://link.springer.com/article/10.1186/s13059-019-1832-y) - Emms and Kelly 2019
+  * MCScanX: [MCScanX: a toolkit for detection and evolutionary analysis of gene synteny and collinearity](https://academic.oup.com/nar/article/40/7/e49/1202057) - Wang et al 2012
+  * GeneSpace: [GENESPACE tracks regions of interest and gene copy number variation across multiple genomes](https://elifesciences.org/articles/78526) - Lovell et al 2022
+  * SyRI: [SyRI: finding genomic rearrangements and local sequence differences from whole-genome assemblies](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1911-0) - Goel et al 2019
+  * Plotsr: [plotsr: visualizing structural similarities and rearrangements between multiple genomes](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1911-0] - Goel et al 2022
+* [Test 3](https://docs.google.com/document/d/1E-tdL7H1pcb_eNfBi0nw-kM8cEHduloJCTd99XQeqCQ/edit?usp=sharing) - Due midnight Nov 3
 * Lab: Long Reads IV - [[Comparing other genomes with Syri and RIdeogram]]
 * [Class & Lab Recording]
 
