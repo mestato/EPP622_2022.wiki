@@ -41,6 +41,12 @@ Let's check them out and then run them!
 ```
 nano create_rideogram_karyotype.py
 nano create_rideogram_paf_linkage.py
+```
+We need biopython to run these, so let's set up a generic biopython environment
+```
+conda create -n biopython
+conda activate biopython
+conda install -c conda-forge biopython
 
 python3 create_rideogram_karyotype.py
 python3 create_rideogram_paf_linkage.py
