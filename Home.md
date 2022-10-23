@@ -89,7 +89,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
   * Plotsr: [plotsr: visualizing structural similarities and rearrangements between multiple genomes](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1911-0] - Goel et al 2022
 * [Test 3](https://docs.google.com/document/d/1E-tdL7H1pcb_eNfBi0nw-kM8cEHduloJCTd99XQeqCQ/edit?usp=sharing) - Due midnight Nov 3
 * Lab: Long Reads IV - [[Comparing other genomes with Syri and RIdeogram]]
-* [Class & Lab Recording](https://drive.google.com/file/d/1ja13NBjELuBxYW1ia8AiGYMb8RioQxb-/view?usp=sharing)
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/d99df712-34d6-4826-b531-bf29ec1d7a8f)
 * Screen
   * [Screen instructions](https://www.gnu.org/software/screen/manual/html_node/index.html) - the FULL docs
   * [Screen cheatsheet](https://gist.github.com/jctosta/af918e1618682638aa82) - one of many out there, more convenient for casual use
