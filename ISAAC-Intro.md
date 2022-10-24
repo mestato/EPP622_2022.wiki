@@ -1,8 +1,19 @@
+Get set up on ISAAC
+
+* Navigate to https://portal.acf.utk.edu/accounts/request
+* Click on “I have a UT NetID”
+* Authenticate with NetID, password and Duo two factor
+* A form will then be presented with information collected from the University.  There are at least two fields that the user needs to update: Salutation (Mr., Dr. etc.) Citizenship, and maybe another. Look for the required fields marked with an *
+* Once the form is filled out click through to the next item
+* Type that project name ISAAC-UTK0208 (with the alphabetic characters in uppercase) to request to be added.
+That should be it.
+
+
 Notes
 * You should never run jobs on the login node! It is only to set up your scripts to launch your jobs through the scheduler.
 * Keep the [documentation](https://oit.utk.edu/hpsc/isaac-open-enclave-new-kpb/system-overview-cluster-at-kpb/) handy!
 * The [user portal](https://portal.acf.tennessee.edu/) will enable you to see what projects you are a part of and where you can store data and how much
-* You should be a part of ACF-UTK0138(Fall 2020: EPP 622: Bioinformatics Applications) and see storage at /lustre/isaac/proj/UTK0138
+* You should be a part of ISAAC-UTK0208 and see storage at /lustre/isaac/proj/UTK0138
 * Your default 
 
 
