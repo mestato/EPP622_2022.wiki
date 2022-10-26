@@ -95,9 +95,10 @@ Thursday | December 1 |   | No class. Work on Test 4.
   * [Screen cheatsheet](https://gist.github.com/jctosta/af918e1618682638aa82) - one of many out there, more convenient for casual use
 
 ### Class 17. Tuesday, October 25, ISAAC (In person.)
-* Slides: ISAAC (Meg)
+* No Slides
 * Lab: [[ISAAC Intro]]
 * Recordings - [Part 1](https://utk.instructuremedia.com/embed/cbc07df2-4b15-4e01-93f3-d832de6457f8) and [Part2](https://utk.instructuremedia.com/embed/716696db-f7a3-4fbd-ab14-eb1753eee31b)
+* [Lots more instructional videos from OIT](https://oit.utk.edu/hpsc/overview/workshop-recordings/)
 
 ### Class 18. Thursday, October 27, (No class. Work on Test 3. Consider attending PRC.) 
 * ASSIGNMENT 3
