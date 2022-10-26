@@ -35,7 +35,7 @@ bwa
 
 Go to the project directory
 ```
-/lustre/isaac/proj/UTK0032/
+/lustre/isaac/proj/UTK0208/
 ```
 You will see a directory set up for our practice. cd into it and create a directory for your lab
 ```
