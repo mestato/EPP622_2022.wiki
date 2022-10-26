@@ -97,6 +97,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 17. Tuesday, October 25, ISAAC (In person.)
 * Slides: ISAAC (Meg)
 * Lab: [[ISAAC Intro]]
+* Recordings - [Part 1](https://utk.instructuremedia.com/embed/cbc07df2-4b15-4e01-93f3-d832de6457f8) and [Part2](https://utk.instructuremedia.com/embed/716696db-f7a3-4fbd-ab14-eb1753eee31b)
 
 ### Class 18. Thursday, October 27, (No class. Work on Test 3. Consider attending PRC.) 
 * ASSIGNMENT 3
