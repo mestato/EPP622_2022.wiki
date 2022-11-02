@@ -66,7 +66,9 @@ Thursday | December 1 |   | No class. Work on Test 4.
 
 ### Class 20. Thursday, November 3, RNA I (In person.)
 * Slides: [RNASeq Intro](https://docs.google.com/presentation/d/1dROizqBVwxJrB8RtyK0qsOFRnSy-t5Y2/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) 
-* Lab: [[RNASeq I - QC, Mapping w/ STAR]]
+* Lab: 
+  * [[grep and sed]]
+  * [[RNASeq I - QC, Mapping w/ STAR]]
 * Readings
   * [RNA Sequencing Data: Hitchhiker’s Guide to Expression Analysis](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-072018-021255) - Van den Berge 2019
   * [RNA sequencing: the teenage years](https://www.nature.com/articles/s41576-019-0150-2) - Stark et al 2019
