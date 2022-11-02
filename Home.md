@@ -65,6 +65,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 19. Tuesday, November 1 (No class. Work on Test 3.)
 
 ### Class 20. Thursday, November 3, RNA I (In person.)
+* [AgBioData Video](https://drive.google.com/drive/folders/1Y9EhPTg4B9XFetrM9z8vDr-bouDuPRs4)- FAIR databases
 * Slides: [RNASeq Intro](https://docs.google.com/presentation/d/1dROizqBVwxJrB8RtyK0qsOFRnSy-t5Y2/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) 
 * Lab: 
   * [[grep and sed]] - Not finished, try [https://ryanstutorials.net/linuxtutorial/grep.php#examples](https://ryanstutorials.net/linuxtutorial/grep.php#examples) and [https://www.grymoire.com/Unix/Sed.html](https://www.grymoire.com/Unix/Sed.html)
