@@ -8,7 +8,7 @@ Create a file, data.txt
 ## phenotyping data
 ## ID BRACT_COLOR LEAF_COLOR HEIGHT
 121 white green 210
-342 red green 110
+342 red green 111
 566 white green 220
 578 red red 311
 789 white red 250
@@ -90,6 +90,8 @@ Don't forget pipes
 ```
 grep -v '^#' data.txt | grep 'red'
 ```
+
+grep
 
 ## Sed
 Find and replace practice
