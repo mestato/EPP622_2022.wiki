@@ -67,7 +67,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 20. Thursday, November 3, RNA I (In person.)
 * Slides: [RNASeq Intro](https://docs.google.com/presentation/d/1dROizqBVwxJrB8RtyK0qsOFRnSy-t5Y2/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true) 
 * Lab: 
-  * [[grep and sed]]
+  * [[grep and sed]] - Not finished, try [https://ryanstutorials.net/linuxtutorial/grep.php#examples](https://ryanstutorials.net/linuxtutorial/grep.php#examples) and [https://www.grymoire.com/Unix/Sed.html](https://www.grymoire.com/Unix/Sed.html)
   * [[RNASeq I - QC, Mapping w/ STAR]]
 * Readings
   * [RNA Sequencing Data: Hitchhiker’s Guide to Expression Analysis](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-072018-021255) - Van den Berge 2019
