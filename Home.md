@@ -70,6 +70,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * Lab: 
   * [[grep and sed]] - Not finished, try [https://ryanstutorials.net/linuxtutorial/grep.php#examples](https://ryanstutorials.net/linuxtutorial/grep.php#examples) and [https://www.grymoire.com/Unix/Sed.html](https://www.grymoire.com/Unix/Sed.html)
   * [[RNASeq I - QC, Mapping w/ STAR]]
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/0a36de8e-c9fc-4378-a935-a3d37d7c5e84)
 * Readings
   * [RNA Sequencing Data: Hitchhiker’s Guide to Expression Analysis](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-072018-021255) - Van den Berge 2019
   * [RNA sequencing: the teenage years](https://www.nature.com/articles/s41576-019-0150-2) - Stark et al 2019
