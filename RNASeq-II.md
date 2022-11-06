@@ -116,10 +116,13 @@ Now edit starCountTA.qsh
 #SBATCH --array=1-3
 
 module load star
+
 readonefile=$(sed -n -e "${SLURM_ARRAY_TASK_ID} p" filenames.txt)
 echo "readonefile is $readonefile"
+
 readtwofile=$(echo $readonefile | sed 's/_1.fastq.gz/_2.fastq.gz/')
 echo "readtwofile is $readtwofile"
+
 outprefix=$(echo $readonefile | sed 's/_1.fastq.gz//')
 echo "outprefix is $outprefix"
 
