@@ -80,3 +80,58 @@ STAR \
 --quantMode TranscriptomeSAM GeneCounts
 ```
 Note new genomeDir location and new quantMode flag, also more cores and time. Submit with `sbatch`.
+
+## Task Arrays
+
+We've got EarlyBlooming1 rolling along with no problems (hopefully), but what about the other three? Lets create a task array. Start by putting the forward read file names in a new file:
+
+```
+ls *1.fastq.gz > filenames.txt
+```
+You can check it worked with nano or cat. I'm also going to remove early blooming 1 since we've already got it running. Final file should look like this:
+```
+EarlyBloomingRep2_1.fastq.gz
+LateBloomingRep1_1.fastq.gz
+LateBloomingRep2_1.fastq.gz
+```
+
+Now tweaking the submission script. First, we'll use sed to take the number provided from ${SLURM_ARRAY_TASK_ID} and pull out the corresponding line number in filenames.txt. Next, we'll use sed again to pull out the same name (using a regex and the input filename), which will allow us to create the reverse file name and the output file name. 
+
+```
+cp starCount.qsh starCountTA.qsh
+```
+
+Now edit starCountTA.qsh
+```
+
+#!/bin/bash
+#SBATCH -J star-mapTA
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH -A ISAAC-UTK0208
+#SBATCH -p condo-epp622
+#SBATCH -q condo
+#SBATCH -t 02:00:00
+#SBATCH --mem-per-cpu=8G
+#SBATCH --array=1-3
+
+module load star
+readonefile=$(sed -n -e "${SLURM_ARRAY_TASK_ID} p" filenames.txt)
+echo "readonefile is $readonefile"
+readtwofile=$(echo $readonefile | sed 's/_1.fastq.gz/_2.fastq.gz/')
+echo "readtwofile is $readtwofile"
+outprefix=$(echo $readonefile | sed 's/_1.fastq.gz//')
+echo "outprefix is $outprefix"
+
+time \
+STAR \
+--genomeDir /lustre/isaac/proj/UTK0208/rnaseq/raw_data/STAR_gtf_idx \
+--runThreadN 8 \
+--readFilesIn $readonefile $readtwofile \
+--readFilesCommand zcat \
+--outFileNamePrefix $outprefix \
+--outSAMtype BAM SortedByCoordinate \
+--quantMode TranscriptomeSAM GeneCounts
+```
+
+Submit and see if it worked.
