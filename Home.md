@@ -77,7 +77,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 
 ### Class 21. Tuesday, November 8, RNA II (In person.)
 * Slides: Project Design, GFF (Meg)
-* Lab: RNASeq II - Salmon, tximport
+* Lab: [[RNASeq II]] - gff/gtf, star mapping and counting, task array example
 * Readings
   * [Alignment and mapping methodology influence transcript abundance estimation](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02151-8)- Srivastava et al 2020
   * [Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences](https://f1000research.com/articles/4-1521/v2)- Soneson et al 2016
@@ -85,7 +85,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 
 ### Class 22. Thursday, November 10, RNA III (In person.) 
 * Slides: Normalization, Data Exploration (Meg) 
-* Lab: RNASeq III - DESeq2, EdgeR
+* Lab: RNASeq II - Salmon, tximport, DESeq2
 
 ### Class 23. Tuesday, November 15, RNA IV (In person.)
 * Slides: ABD3: Biological databases and types of data (Beant)
