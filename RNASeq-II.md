@@ -1,3 +1,6 @@
+Follow up from last time... what happened to your read mapping? Mine was killed due to time. We'll need to give it more time for this lab.
+
+
 STAR isn't just a mapper, it can also count reads. But we'll need a gtf instead of a gff. (Thank you biostars!)
 
 ## GFF to GTF and reindex
@@ -57,11 +60,11 @@ Edit starCount.qsh:
 #!/bin/bash
 #SBATCH -J star-map
 #SBATCH --nodes=1
-#SBATCH --ntasks=4
+#SBATCH --ntasks=8
 #SBATCH -A ISAAC-UTK0208
 #SBATCH -p condo-epp622
 #SBATCH -q condo
-#SBATCH -t 01:00:00
+#SBATCH -t 02:00:00
 #SBATCH --mem-per-cpu=8G
 
 module load star
@@ -69,11 +72,11 @@ module load star
 time \
 STAR \
 --genomeDir /lustre/isaac/proj/UTK0208/rnaseq/raw_data/STAR_gtf_idx \
---runThreadN 4 \
+--runThreadN 8 \
 --readFilesIn EarlyBlommingRep1_1.fastq.gz EarlyBlommingRep1_2.fastq.gz \
 --readFilesCommand zcat \
 --outFileNamePrefix EarlyBlommingRep1 \
 --outSAMtype BAM SortedByCoordinate \
 --quantMode TranscriptomeSAM GeneCounts
 ```
-Note new genomeDir location and new quantMode flag. Submit with `sbatch`.
+Note new genomeDir location and new quantMode flag, also more cores and time. Submit with `sbatch`.
