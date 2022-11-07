@@ -76,7 +76,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
   * [RNA sequencing: the teenage years](https://www.nature.com/articles/s41576-019-0150-2) - Stark et al 2019
 
 ### Class 21. Tuesday, November 8, RNA II (In person.)
-* Slides: Project Design, GFF (Meg)
+* Slides: [Project Design, GFF](https://docs.google.com/presentation/d/1EyyJT2-zkjqnDY31T6uf6rTLMmLvVClw/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
 * Lab: [[RNASeq II]] - gff/gtf, star mapping and counting, task array example
 * Readings
   * [Alignment and mapping methodology influence transcript abundance estimation](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02151-8)- Srivastava et al 2020
