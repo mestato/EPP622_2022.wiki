@@ -85,7 +85,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 
 ### Class 22. Thursday, November 10, RNA III (In person.) 
 * Slides: Normalization, Data Exploration (Meg) 
-* Lab: RNASeq II - [[Salmon, tximport, DESeq2]]
+* Lab: RNASeq II - [[Salmon]], tximport, DESeq2
 
 ### Class 23. Tuesday, November 15, RNA IV (In person.)
 * Slides: ABD3: Biological databases and types of data (Beant)
