@@ -1,0 +1,55 @@
+Indexing the transcriptome. A bit more complicated than we are used to. let's follow the instructions to use the entire genome as a decoy...
+
+Concatenating the genome to the end of the transcriptome you want to index
+```
+cat Ppersica_298_v2.1.transcript.fa Ppersica_298_v2.0.fa > Ppersica_298_v2.1.transcript.DECOY.fa
+```
+Populating the decoys.txt file with the chromosome names.
+```
+grep '^>' Ppersica_298_v2.0.fa | sed 's/>//' > decoys.txt
+```
+
+Get info on how to index
+```
+/lustre/isaac/proj/UTK0208/rnaseq/software/salmon-1.9.0_linux_x86_64/bin/salmon index -h
+```
+
+Write our script and submit.
+```
+#!/bin/bash
+#SBATCH -J index
+#SBATCH --nodes=1
+#SBATCH --ntasks=2
+#SBATCH -A ISAAC-UTK0208
+#SBATCH -p condo-epp622
+#SBATCH -q condo
+#SBATCH -t 01:00:00
+#SBATCH --mem-per-cpu=16G
+
+time /lustre/isaac/proj/UTK0208/rnaseq/software/salmon-1.9.0_linux_x86_64/bin/salmon \
+        index \
+        -t Ppersica_298_v2.1.transcript.DECOY.fa \
+        -i salmon_transcripts_index \
+        --decoys decoys.txt \
+        -k 31
+```
+
+## Quasi mapping
+
+Go to your analysis directory and set up a 3_salmon folder.
+
+```
+ln -s /lustre/isaac/proj/UTK0208/rnaseq/raw_data/*fastq.gz .
+```
+Script to quasi map
+```
+time /lustre/isaac/proj/UTK0208/rnaseq/software/salmon-1.9.0_linux_x86_64/bin/salmon \
+quant \
+-i ../../../raw_data/salmon_transcripts_index \
+-l IU \
+-1 EarlyBlommingRep1_1.fastq.gz \
+-2 EarlyBlommingRep1_2.fastq.gz \
+--validateMappings \
+-o EarlyBlommingRep1_quant \
+--threads 4
+```
