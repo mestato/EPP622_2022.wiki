@@ -81,6 +81,26 @@ STAR \
 ```
 Note new genomeDir location and new quantMode flag, also more cores and time. Submit with `sbatch`.
 
+## Email!
+It would be convenient if the computer let us know when the tasks are complete. We can ask it to send us emails for when a job begins, when it ends, and if it fails.
+
+Dummy job, put in email.qsh:
+```
+#!/bin/bash
+#SBATCH -J email
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH -A ISAAC-UTK0208
+#SBATCH -p condo-epp622
+#SBATCH -q condo
+#SBATCH -t 00:01:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=YOURUSERNAME@utk.edu
+
+echo "All done! Send me an email."
+```
+
+
 ## Task Arrays
 
 We've got EarlyBlooming1 rolling along with no problems (hopefully), but what about the other three? Lets create a task array. Start by putting the forward read file names in a new file:
@@ -114,6 +134,8 @@ Now edit starCountTA.qsh
 #SBATCH -t 02:00:00
 #SBATCH --mem-per-cpu=8G
 #SBATCH --array=1-3
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=mstaton1@utk.edu
 
 module load star
 
@@ -138,3 +160,5 @@ STAR \
 ```
 
 Submit and see if it worked.
+
+
