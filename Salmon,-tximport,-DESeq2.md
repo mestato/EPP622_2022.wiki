@@ -43,7 +43,18 @@ ln -s /lustre/isaac/proj/UTK0208/rnaseq/raw_data/*fastq.gz .
 ```
 Script to quasi map
 ```
-time /lustre/isaac/proj/UTK0208/rnaseq/software/salmon-1.9.0_linux_x86_64/bin/salmon \
+#!/bin/bash
+#SBATCH -J salmon
+#SBATCH --nodes=1
+#SBATCH --ntasks=4
+#SBATCH -A ISAAC-UTK0208
+#SBATCH -p condo-epp622
+#SBATCH -q condo
+#SBATCH -t 00:20:00
+#SBATCH --mem-per-cpu=4G
+
+time \
+/lustre/isaac/proj/UTK0208/rnaseq/software/salmon-1.9.0_linux_x86_64/bin/salmon \
 quant \
 -i ../../../raw_data/salmon_transcripts_index \
 -l IU \
@@ -53,3 +64,41 @@ quant \
 -o EarlyBlommingRep1_quant \
 --threads 4
 ```
+
+Batch array. We'll use the same filenames script.
+```
+cp ../2_star/filenames.txt .
+```
+
+Carefully construct script:
+```
+#!/bin/bash
+#SBATCH -J salmonTA
+#SBATCH --nodes=1
+#SBATCH --ntasks=4
+#SBATCH -A ISAAC-UTK0208
+#SBATCH -p condo-epp622
+#SBATCH -q condo
+#SBATCH -t 00:20:00
+#SBATCH --mem-per-cpu=4G
+#SBATCH --array=1-3
+
+readonefile=$(sed -n -e "${SLURM_ARRAY_TASK_ID} p" filenames.txt)
+echo "readonefile is $readonefile"
+readtwofile=$(echo $readonefile | sed 's/_1.fastq.gz/_2.fastq.gz/')
+echo "readtwofile is $readtwofile"
+outprefix=$(echo $readonefile | sed 's/_1.fastq.gz//')
+echo "outprefix is $outprefix"
+
+time \
+/lustre/isaac/proj/UTK0208/rnaseq/software/salmon-1.9.0_linux_x86_64/bin/salmon \
+quant \
+-i ../../../raw_data/salmon_transcripts_index \
+-l IU \
+-1 $readonefile \
+-2 $readtwofile \
+--validateMappings \
+-o ${outputprefix}_quant \
+--threads 4
+```
+And run with sbatch
