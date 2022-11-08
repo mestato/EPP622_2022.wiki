@@ -81,6 +81,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * Readings
   * [Alignment and mapping methodology influence transcript abundance estimation](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02151-8)- Srivastava et al 2020
   * [Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences](https://f1000research.com/articles/4-1521/v2)- Soneson et al 2016
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/1be025ea-d8bb-476f-9207-16556c0f2ce5)
 
 
 ### Class 22. Thursday, November 10, RNA III (In person.) 
