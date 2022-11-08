@@ -1,3 +1,10 @@
+## More squeue
+We can look at all the jobs competing for our resources for the class (you can do this for any partition)
+```
+squeue -p condo-epp622
+```
+
+## Salmon indexing
 Indexing the transcriptome. A bit more complicated than we are used to. let's follow the instructions to use the entire genome as a decoy...
 
 Concatenating the genome to the end of the transcriptome you want to index
@@ -87,8 +94,8 @@ readonefile=$(sed -n -e "${SLURM_ARRAY_TASK_ID} p" filenames.txt)
 echo "readonefile is $readonefile"
 readtwofile=$(echo $readonefile | sed 's/_1.fastq.gz/_2.fastq.gz/')
 echo "readtwofile is $readtwofile"
-outprefix=$(echo $readonefile | sed 's/_1.fastq.gz//')
-echo "outprefix is $outprefix"
+quantdir=$(echo $readonefile | sed 's/_1.fastq.gz/_quant/')
+echo "quantdir is $quantdir"
 
 time \
 /lustre/isaac/proj/UTK0208/rnaseq/software/salmon-1.9.0_linux_x86_64/bin/salmon \
@@ -98,7 +105,15 @@ quant \
 -1 $readonefile \
 -2 $readtwofile \
 --validateMappings \
--o ${outputprefix}_quant \
+-o $quantdir \
 --threads 4
 ```
 And run with sbatch
+
+## Salmon vs STAR
+
+Lets compare our read mapping rates from within the 3_salmon directory
+```
+grep 'Mapping rate' slurm*
+grep 'Uniquely mapped reads %' ../2_star/*Log.final.out
+```
