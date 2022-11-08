@@ -117,3 +117,18 @@ Lets compare our read mapping rates from within the 3_salmon directory
 grep 'Mapping rate' slurm*
 grep 'Uniquely mapped reads %' ../2_star/*Log.final.out
 ```
+
+Lets compare our ambiguous read count
+```
+```
+
+Lets compare the itme taken to map
+```
+grep "^real" slurm*
+grep "^real" ../2_star/slurm*
+```
+
+For future reference the time command outputs three measures of time:
+* real or total or elapsed (wall clock time) is the time from start to finish of the call. It is the time from the moment you hit the Enter key until the moment the command is completed.
+* user - amount of CPU time spent in user mode.
+* system or sys - amount of CPU time spent in kernel mode.
