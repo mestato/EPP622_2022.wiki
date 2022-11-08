@@ -112,17 +112,13 @@ And run with sbatch
 
 ## Salmon vs STAR
 
-Lets compare our read mapping rates from within the 3_salmon directory
+Let's compare our read mapping rates from within the 3_salmon directory
 ```
 grep 'Mapping rate' slurm*
 grep 'Uniquely mapped reads %' ../2_star/*Log.final.out
 ```
 
-Lets compare our ambiguous read count
-```
-```
-
-Lets compare the itme taken to map
+Let's compare the time taken to map
 ```
 grep "^real" slurm*
 grep "^real" ../2_star/slurm*
