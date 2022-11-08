@@ -37,7 +37,6 @@ STAR \
 --runThreadN 1 \
 --genomeSAindexNbases 11 \
 --sjdbGTFfile Ppersica_298_v2.1.gene_exons.gtf \
---sjdbGTFtagExonParentTranscript Parent \
 --sjdbOverhang 149
 ```
 
