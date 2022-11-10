@@ -87,6 +87,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 22. Thursday, November 10, RNA III (In person.) 
 * Slides: [Normalization, Data Exploration](https://docs.google.com/presentation/d/1KPOHTPmmmIRCYwjlo5FIC7crqQmu1i9H/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
 * Lab: RNASeq II - [[Salmon]], [[DESeq2 with star]]
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/a4382b1d-a6c0-48a3-8fc5-6705a601f4d7)
 
 ### Class 23. Tuesday, November 15, RNA IV (In person.)
 * Slides: ABD3: Biological databases and types of data (Beant)
