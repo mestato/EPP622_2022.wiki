@@ -23,6 +23,10 @@ scp YOURUSERNAME@login.isaac.utk.edu:/lustre/isaac/proj/UTK0208/rnaseq/analysis/
 scp YOURUSERNAME@login.isaac.utk.edu:/lustre/isaac/proj/UTK0208/rnaseq/raw_data/Ppersica_298_v2.1.annotation_info.txt .
 pwd
 ```
+Fix misspelling
+```
+mv EarlyBlommingRep1ReadsPerGene.out.fixed.tab EarlyBloomingRep1ReadsPerGene.out.fixed.tab
+```
 
 ### R
 ```
