@@ -93,12 +93,10 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * Slides: [DMPs and TRUST](https://docs.google.com/presentation/d/1P7m3yLeGc9L5dnQU7Zmm29Sp5zltgSWya5Rh16DPCK0/edit?usp=sharing)
 * Lab:  RNASeq IV - [[DESeq2 with star]], [[DESeq2 with salmon]]
 
-### Class 24. Thursday, November 17, FAIR I (Online Only. Consider attending PRC.)
-* Slides: ABD4: Finding and obtaining data (Meg or recording)
-* Lab: FAIR I
+### Class 24. Thursday, November 17, FAIR I (No class. Consider attending PRC.)
 
 ### Class 25. Tuesday, November 22, FAIR II (In person.) 
-* Slides: ABD5: Submitting data, DMPs (Meg or recording) 
+* Slides: ABD5: Submitting data 
 * Lab: FAIR II
 
 ### Thursday, November 24, No class. UTK Holiday. 
