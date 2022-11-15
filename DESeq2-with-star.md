@@ -143,8 +143,8 @@ write.table(res.anno, file="DEG_sig.txt", sep = "\t", row.names = F)
 Notes for ONLY if you have an M1 mac:
 ```
 curl -O https://mac.r-project.org/tools/gfortran-12.0.1-20220312-is-darwin20-arm64.tar.xz
-tar fxz gfortran-12.0.1-20220312-is-darwin20-arm64.tar.xz -C /
-echo "export PATH=$PATH:/opt/R/arm64/gfortran/bin" >> .zshrc
+sudo tar fxz gfortran-12.0.1-20220312-is-darwin20-arm64.tar.xz -C /
+sudo echo "export PATH=$PATH:/opt/R/arm64/gfortran/bin" >> .zshrc
 ```
 * Make sure it installed into /opt/R/arm64/gfortran/bin
 * Open new terminal, check $PATH, restart R, reinstall DESeq2 
