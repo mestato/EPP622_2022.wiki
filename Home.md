@@ -92,6 +92,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 23. Tuesday, November 15, RNA IV (In person.)
 * Slides: [DMPs and TRUST](https://docs.google.com/presentation/d/1P7m3yLeGc9L5dnQU7Zmm29Sp5zltgSWya5Rh16DPCK0/edit?usp=sharing)
 * Lab:  RNASeq IV - [[DESeq2 with star]], [[DESeq2 with salmon]]
+* [Class & Lab Recording](https://utk.instructuremedia.com/embed/4dc55da0-766a-4f59-9600-6d28d521ab86) **30-40s pause starting at 04:14 due to network interruption!**
 
 ### Class 24. Thursday, November 17, FAIR I (No class. Consider attending PRC.)
 
