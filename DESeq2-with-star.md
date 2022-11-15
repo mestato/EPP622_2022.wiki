@@ -92,6 +92,7 @@ rld <- rlog(dds, blind=FALSE)
 
 sampleDists <- dist(t(assay(rld)))
 sampleDistMatrix <- as.matrix(sampleDists)
+rownames(sampleDistMatrix) <- rld$genotype
 colors <- colorRampPalette( rev(brewer.pal(9, "Blues")) )(255)
 pheatmap(sampleDistMatrix,
          clustering_distance_rows=sampleDists,
