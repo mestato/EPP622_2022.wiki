@@ -130,9 +130,6 @@ annotat <- read.csv("Ppersica_298_v2.1.annotation_info.txt", header = TRUE, comm
 annotat <- annotat[!duplicated(annotat[,2]),]
 head(annotat)
 
-# remove '.v2.1' in the gene name to match the locus name in the annotation file
-rownames(res_sig) <- gsub('.v2.1','',rownames(res_sig))
-
 # Merge annotation content to DEGs
 res.anno <- merge(res_sig, annotat, by.x = "row.names", by.y = "locusName", all.x = TRUE, all.y = FALSE)
 ## write annotated results to table
