@@ -143,7 +143,9 @@ write.table(res.anno, file="DEG_sig.txt", sep = "\t", row.names = F)
 
 ## DESEQ2 troubleshooting
 
-Notes for ONLY if you have an M1 mac and error relates to gfortran. On a zch terminal:
+### Notes for ONLY if you have an M1 mac and error relates to gfortran. 
+
+On a zch terminal:
 ```
 curl -O https://mac.r-project.org/tools/gfortran-12.0.1-20220312-is-darwin20-arm64.tar.xz
 sudo tar fxz gfortran-12.0.1-20220312-is-darwin20-arm64.tar.xz -C /
@@ -152,7 +154,7 @@ sudo echo "export PATH=$PATH:/opt/R/arm64/gfortran/bin" >> .zshrc
 * Make sure it installed into /opt/R/arm64/gfortran/bin
 * Open new terminal, check $PATH, restart R, reinstall DESeq2 
 
-Notes for ONLY if you have an M1 mac and error relates to no permission to write:
+### Notes for ONLY if you have an M1 mac and error relates to no permission to write:
 
 Find out the library paths in R"
 ```
