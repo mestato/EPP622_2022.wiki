@@ -17,8 +17,10 @@ Move over into R
 ```
 # folder with counts file
 setwd("/Users/margaretstaton/Desktop/PrunusDormancy/salmon")
+
 #BiocManager::install("tximport")
 library("tximport")
+#BiocManager::install("GenomicFeatures")
 library("GenomicFeatures")
 library( "DESeq2")
 library("pheatmap")
@@ -56,7 +58,7 @@ sampleTable <- data.frame(sampleName = sampleName,
 sampleTable$genotype <- factor(sampleTable$genotype)
 
 # then below...
-dds <- DESeqDataSetFromTximport(txi, sampleTable, ~genotype)
+ddsTXI <- DESeqDataSetFromTximport(txi, sampleTable, ~genotype)
 
 ##-------------------------------------------------
 ##--------- now we can get to deseq2, similar code as we used before for STAR
@@ -64,166 +66,68 @@ dds <- DESeqDataSetFromTximport(txi, sampleTable, ~genotype)
 
 ##Prefiltering very lowly expressed reads, which will make everything else run faster
 
-keep <- rowSums(counts(dds)) >= 10
-dds <- dds[keep,]
-dds
-# Do the differential expression analysis (we'll learn more about this in the next lab, right now we just want the software to accept all the data so we can explore the data a bit).
+keepTXI <- rowSums(counts(ddsTXI)) >= 10
+ddsTXI <- ddsTXI[keepTXI,]
+ddsTXI
 
-dds <- DESeq(dds)
-res <- results(dds)
-res
+ddsTXI <- DESeq(ddsTXI)
+resTXI <- results(ddsTXI)
+resTXI
 
 # Check dispersion plot
 
-plotDispEsts(dds)
+plotDispEsts(ddsTXI)
 
 #Now we actually need to transform the data again. From the vignette: "In order to test for differential expression, we operate on raw counts and use discrete distributions as described in the previous section on differential expression. However for other downstream analyses – e.g. for visualization or clustering – it might be useful to work with transformed versions of the count data."
 
 # Lets go with rlog.
 
-rld <- rlog(dds, blind=FALSE)
+rldTXI <- rlog(ddsTXI, blind=FALSE)
 
 #Sample to sample distances
 
-sampleDists <- dist(t(assay(rld)))
-sampleDistMatrix <- as.matrix(sampleDists)
+sampleDistsTXI <- dist(t(assay(rldTXI)))
+sampleDistMatrixTXI <- as.matrix(sampleDistsTXI)
+rownames(sampleDistMatrixTXI) <- rldTXI$genotype
 colors <- colorRampPalette( rev(brewer.pal(9, "Blues")) )(255)
-pheatmap(sampleDistMatrix,
-         clustering_distance_rows=sampleDists,
-         clustering_distance_cols=sampleDists,
+pheatmap(sampleDistMatrixTXI,
+         clustering_distance_rows=sampleDistsTXI,
+         clustering_distance_cols=sampleDistsTXI,
          col=colors)
 #PCA
 
-plotPCA(rld, intgroup=c("genotype"))
+plotPCA(rldTXI, intgroup=c("genotype"))
 
 # Lets go back to investigating our results
 
-summary(res)
+summary(resTXI)
 
 # For easy access to the genes of interest, let's create a dataframe with only the genes with an adjusted p value less than 0.05.
 
-res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
-head(res_sig)
-dim(res_sig)
+res_sigTXI <- as.data.frame(resTXI[ which(resTXI$padj < 0.05),])
+head(res_sigTXI)
+dim(res_sigTXI)
 
 #Lets sort the dataframe so we can see the most significant genes:
 
-res_sig <- res_sig[order(res_sig$padj),]
+res_sigTXI <- res_sigTXI[order(res_sigTXI$padj),]
 
 #To see the 10 most significant genes, we can do a head and request 10 lines:
 
-head(res_sig, n=10)
+head(res_sigTXI, n=10)
 
 #Add gene annotation
 # You can add gene annotation to your data frame, making it easier to see what each gene is. You'll need to download the annotation file
 
 # read annotation info file in
-annotat <- read.csv("Ppersica_298_v2.1.annotation_info.txt", header = TRUE, comment.char = '', sep='\t')
+annotat <- read.csv("../Ppersica_298_v2.1.annotation_info.txt", header = TRUE, comment.char = '', sep='\t')
 
 # keep first row for each unique gene in locusName, removing transcript isoforms
 annotat <- annotat[!duplicated(annotat[,2]),]
 head(annotat)
 
-# remove '.v2.1' in the gene name to match the locus name in the annotation file
-rownames(res_sig) <- gsub('.v2.1','',rownames(res_sig))
-
 # Merge annotation content to DEGs
-res.anno <- merge(res_sig, annotat, by.x = "row.names", by.y = "locusName", all.x = TRUE, all.y = FALSE)
+res.annoTXI <- merge(res_sigTXI, annotat, by.x = "row.names", by.y = "locusName", all.x = TRUE, all.y = FALSE)
 ## write annotated results to table
-write.table(res.anno, file="DEG_sig.txt", sep = "\t", row.names = F)
-
-
-
-
-
-
-
-
-
-## set up a dataframe with our important information: filename, sample name, condition (in this case, genotype). Conditions need to be factors, not character type
-
-sampleFiles <- grep("Rep",list.files(),value=TRUE)
-sampleGenotype <- sub("(.*ming).*","\\1",sampleFiles)
-sampleName <- sub("(.*mingRep[0-9]+).*","\\1",sampleFiles)
-sampleTable <- data.frame(sampleName = sampleName,
-                          fileName = sampleFiles,
-                          genotype = sampleGenotype)
-sampleTable$genotype <- factor(sampleTable$genotype)
-
-## You could alternatively import a spreadsheet, again be sure experimental variables are factors
-## sampleTable <- read.table("sampleTable.txt", header=TRUE, colClasses=c("character", "character", "factor"))
-
-## import count data into a DESeqDataSet 
-dds <- DESeqDataSetFromHTSeqCount(sampleTable = sampleTable, directory = '.', design = ~ genotype)
-dds
-
-##Prefiltering very lowly expressed reads, which will make everything else run faster
-
-keep <- rowSums(counts(dds)) >= 10
-dds <- dds[keep,]
-dds
-# Do the differential expression analysis (we'll learn more about this in the next lab, right now we just want the software to accept all the data so we can explore the data a bit).
-
-dds <- DESeq(dds)
-res <- results(dds)
-res
-
-# Check dispersion plot
-
-plotDispEsts(dds)
-
-#Now we actually need to transform the data again. From the vignette: "In order to test for differential expression, we operate on raw counts and use discrete distributions as described in the previous section on differential expression. However for other downstream analyses – e.g. for visualization or clustering – it might be useful to work with transformed versions of the count data."
-
-# Lets go with rlog.
-
-rld <- rlog(dds, blind=FALSE)
-
-#Sample to sample distances
-
-sampleDists <- dist(t(assay(rld)))
-sampleDistMatrix <- as.matrix(sampleDists)
-colors <- colorRampPalette( rev(brewer.pal(9, "Blues")) )(255)
-pheatmap(sampleDistMatrix,
-         clustering_distance_rows=sampleDists,
-         clustering_distance_cols=sampleDists,
-         col=colors)
-#PCA
-
-plotPCA(rld, intgroup=c("genotype"))
-
-# Lets go back to investigating our results
-
-summary(res)
-
-# For easy access to the genes of interest, let's create a dataframe with only the genes with an adjusted p value less than 0.05.
-
-res_sig <- as.data.frame(res[ which(res$padj < 0.05),])
-head(res_sig)
-dim(res_sig)
-
-#Lets sort the dataframe so we can see the most significant genes:
-
-res_sig <- res_sig[order(res_sig$padj),]
-
-#To see the 10 most significant genes, we can do a head and request 10 lines:
-
-head(res_sig, n=10)
-
-#Add gene annotation
-# You can add gene annotation to your data frame, making it easier to see what each gene is. You'll need to download the annotation file
-
-# read annotation info file in
-annotat <- read.csv("Ppersica_298_v2.1.annotation_info.txt", header = TRUE, comment.char = '', sep='\t')
-
-# keep first row for each unique gene in locusName, removing transcript isoforms
-annotat <- annotat[!duplicated(annotat[,2]),]
-head(annotat)
-
-# remove '.v2.1' in the gene name to match the locus name in the annotation file
-rownames(res_sig) <- gsub('.v2.1','',rownames(res_sig))
-
-# Merge annotation content to DEGs
-res.anno <- merge(res_sig, annotat, by.x = "row.names", by.y = "locusName", all.x = TRUE, all.y = FALSE)
-## write annotated results to table
-write.table(res.anno, file="DEG_sig.txt", sep = "\t", row.names = F)
+write.table(res.annoTXI, file="DEG_sig.salmonTXI.txt", sep = "\t", row.names = F)
 ```
