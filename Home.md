@@ -97,9 +97,11 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Class 24. Thursday, November 17, FAIR I (No class. Consider attending PRC.)
 
 ### Class 25. Tuesday, November 22, FAIR II (In person.) 
-* Slides: ABD5: Submitting data 
-* Lab: FAIR II
-
+* Slides: [Ontologies and Submitting Data](https://docs.google.com/presentation/d/1gIPekq95MF-YzcAVjUpBrn1-ETeCWO7AZlzT2uC6E10/edit?usp=sharing)
+* Lab: Finish tximport and DESeq2 of salmon quants from last time.
+* Reading:
+  * [Ontologies in Quantitative Biology: A Basis for Comparison, Integration, and Discovery](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000374) Jensen and Bork 2010
+  * [https://www.nature.com/articles/s41597-020-0524-5](https://www.nature.com/articles/s41597-020-0524-5) Schriml 2020
 ### Thursday, November 24, No class. UTK Holiday. 
 
 ### Class 26. Tuesday, November 29, (No class. Work on Test 4.)
