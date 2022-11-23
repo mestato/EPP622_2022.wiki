@@ -105,7 +105,7 @@ Thursday | December 1 |   | No class. Work on Test 4.
 ### Thursday, November 24, No class. UTK Holiday. 
 
 ### Class 26. Tuesday, November 29, (No class. Work on Test 4.)
-ASSIGNMENT 4
+[ASSIGNMENT 4](https://docs.google.com/document/d/1CDIog4azhIJUFaFYxzzlYVw8mcmZD__2bY3SZXnyEWw/edit)
 
 ### Class 27. Thursday, December 1 (No class. Work on Test 4.)
 
