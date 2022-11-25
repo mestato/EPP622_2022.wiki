@@ -102,6 +102,8 @@ Thursday | December 1 |   | No class. Work on Test 4.
 * Reading:
   * [Ontologies in Quantitative Biology: A Basis for Comparison, Integration, and Discovery](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000374) Jensen and Bork 2010
   * [https://www.nature.com/articles/s41597-020-0524-5](https://www.nature.com/articles/s41597-020-0524-5) Schriml 2020
+* [Recording](https://utk.instructuremedia.com/embed/6bb9d31e-ea85-4c35-84fa-b3fcc6a10f13)
+
 ### Thursday, November 24, No class. UTK Holiday. 
 
 ### Class 26. Tuesday, November 29, (No class. Work on Test 4.)
