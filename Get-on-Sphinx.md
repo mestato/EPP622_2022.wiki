@@ -40,9 +40,9 @@ The password for login will be the same as your UTK passcode. Please note that n
 
 If you are a first-time user, you will receive the following message:
 ```
-The authenticity of host 'centaur.ag.utk.edu (160.36.238.143)' can't be established.
+The authenticity of host 'sphinx.ag.utk.edu (160.36.238.143)' can't be established.
 ECDSA key fingerprint is <string_of_numbers>.
 Are you sure you want to continue connecting (yes/no/[fingerprint])
 ```
-Click **yes**. Now you have access to Sphinx!
+Type **yes** and enter. Now you have access to Sphinx!
 
