@@ -9,6 +9,9 @@ The purpose of this site is to provide a resource for students and instructors p
 ```
 ssh username@sphinx.ag.utk.edu
 ```
+## Isaac Allocation
+* ISAAC-UTK0318
+* qos=class; partition=condo-epp622
 
 ## Quick Schedule
 Day | Date | Topic | Format
