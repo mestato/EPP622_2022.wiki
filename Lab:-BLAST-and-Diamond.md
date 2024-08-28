@@ -100,11 +100,13 @@ You'll have to type the absolute path every time unless you add this to your pat
 
 ---
 > Bash environmental variable
+>
 > Environment variables are special variables (like $HOME and $PATH) that contain information about your login session. They're stored for the system shell to use when executing commands. They are usually automatically set, but you can alter them. 
 > [Read more](https://opensource.com/article/19/8/what-are-environment-variables)
 ---
 ---
 > $PATH variable
+>
 > The PATH variable contains a list of directories the system checks before running a command. Updating the PATH variable will enable you to run any executables found in the directories mentioned in PATH from any directory without typing the absolute file path.
 > [Read more](https://www.digitalocean.com/community/tutorials/how-to-view-and-update-the-linux-path-environment-variable)
 ---
