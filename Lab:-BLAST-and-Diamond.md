@@ -88,6 +88,36 @@ blastn -version
 blastp -help
 ```
 
+## Alternatives to Spack
+We can use a locally installed blast version.
+
+```
+/pickett_shared/software/ncbi-blast-2.16.0+/bin/blastn -version
+/pickett_shared/software/ncbi-blast-2.16.0+/bin/blastp -help
+```
+
+You'll have to type the absolute path every time unless you add this to your path variable.
+
+---
+$PATH variable
+---
+
+See what you already have
+```
+echo $PATH
+```
+Add to it
+```
+PATH="/pickett_shared/software/ncbi-blast-2.16.0+/bin:$PATH"
+```
+Now make sure that worked
+```
+blastn -version
+blastp -help
+```
+
+You'll have to do this every time you open a new terminal. Alternatively, you can add this to your ~/.bash_profile and it will automatically be run every time you log in. 
+
 ## BLAST
 
 BLAST is one of the most common bioinformatics tools out there, and many biology students learn to run BLAST for individual or small sets of sequences via a web interface: [you can find a quick tutorial of web BLAST here](https://www.tigm.org/updated-blast-tutorial/). The most popular is probably [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi). However, you can perform many more BLAST computations on an HPC.  
